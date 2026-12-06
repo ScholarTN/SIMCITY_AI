@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06 17:20 UTC",
+ "generated_at": "2026-12-06 17:30 UTC",
  "config": {
   "seeds": 20,
   "agents": 2000,
@@ -783,7 +783,7 @@
    }
   }
  },
- "runtime_s": 400.7994990348816,
+ "runtime_s": 433.0109601020813,
  "conclusions": [
   "Zone rent growth 2023\u21922024: ABM MAE 3.10% vs uniform drift 3.21% and persistence 2.48% \u2014 best: persistence. Zone-level R\u00b2 of the ABM = -0.45.",
   "Zone rent growth 2023\u21922025: ABM MAE 6.20% vs uniform drift 6.63% and persistence 4.86% \u2014 best: persistence. Zone-level R\u00b2 of the ABM = -0.65.",
