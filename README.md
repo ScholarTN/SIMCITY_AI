@@ -2,6 +2,8 @@
 
 SimCity AI lets planners draw interventions on a real map of New York City (rezonings, upzoning, affordable housing, new transit stations and corridors, development restrictions) and simulate how **households, workers, businesses and landlords/developers** respond over 1–10 years. Results are compared against a baseline run from identical starting conditions, with every indicator labelled as *observed*, *simulated* or *estimated*.
 
+**Live demo:** https://simcity-ai.onrender.com · API docs: https://simcity-ai.onrender.com/api/docs (Render free plan: the first visit after a quiet spell takes about a minute to wake up).
+
 > **All projections are modelled scenarios, not guaranteed real-world outcomes.** See [Model validation](#10-model-validation) and [Limitations](#11-limitations).
 
 ![Overview dashboard](docs/screenshots/overview.png)
