@@ -85,7 +85,7 @@ In production a single container serves the built frontend and the API on one po
 | Frontend | React 18, TypeScript 5, Vite 8, Tailwind CSS 3, shadcn/ui-style components on Radix UI, Mapbox GL JS 1.13 + Mapbox GL Draw, Recharts, Lucide icons, React Router 7 |
 | Testing | pytest, httpx/TestClient; Vitest 5, React Testing Library; Playwright (end-to-end checks and screenshots) |
 | Security tooling | pip-audit, npm audit, bandit, executable HTTP security checks |
-| Deployment | Docker (multi-stage, non-root), docker-compose, Render blueprint (`render.yaml`), Railway config (`railway.json`), Vercel config for the dashboard (`frontend/vercel.json`) |
+| Deployment | Docker (multi-stage, non-root), docker-compose, Render blueprint (`render.yaml`), Railway config (`railway.json`), Vercel config for the dashboard (`frontend/vercel.json`), Infrlo/Procfile entry point (`main.py`, `Procfile`) |
 
 Mapbox GL JS 1.13 is the last BSD-licensed release and needs no access token. Without `VITE_MAPBOX_TOKEN` the map uses a self-contained dark background (no third-party tiles); with a token it uses the Mapbox dark basemap.
 
@@ -246,6 +246,14 @@ The image builds the frontend, installs the API, runs as a non-root user and exp
 2. Under *Settings → Networking* click *Generate Domain*. Railway sets `PORT`; the image listens on it.
 3. Optional variables: `SIMCITY_CORS_ORIGINS` (only needed if another site calls the API; the dashboard itself is same-origin), `SIMCITY_MAX_CONCURRENT_JOBS=1` on small plans, and `VITE_MAPBOX_TOKEN` for the Mapbox basemap (a build-time variable).
 4. Saved scenarios live in `/app/var` and are lost on redeploy unless you attach a volume at `/app/var`. Railway mounts volumes as root, so with a volume also set `RAILWAY_RUN_UID=0`.
+
+**Infrlo (single platform, no Docker)**: Infrlo builds Python apps straight from GitHub. The repository root has what its Python detection needs: `requirements.txt` (installs `backend/requirements.txt`), `main.py` (exposes the FastAPI `app`), a `Procfile` and `.python-version`. The dashboard is committed prebuilt in `frontend/dist`, so no Node.js build is needed; the API serves it on the same URL.
+1. In Infrlo choose *Deploy*, pick this repository and branch `claude/elegant-gauss-26teth`.
+2. If it asks for a start command: `uvicorn main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*'`.
+3. Environment variables: `SIMCITY_ENV=production`, `SIMCITY_MAX_CONCURRENT_JOBS=1` (recommended on the free plan). `SIMCITY_CORS_ORIGINS` is not needed because the dashboard is same-origin.
+4. Health check path, if asked: `/api/health`.
+Measured locally: the server idles at about 190 MB and a 10,000-household, 5-year run peaks at about 270 MB, inside the free plan's 512 MB. With 0.1 vCPU expect runs to take roughly ten times longer than on a desktop (a 5,000-household run took 5 s here). Saved runs and scenarios are in `data/simcity.db` and are lost when the app is rebuilt unless the platform offers persistent storage.
+After changing the frontend, rebuild and commit `frontend/dist` (`cd frontend && npm run build`).
 
 **Vercel (dashboard only)**: Vercel runs short-lived serverless functions, which cannot hold the simulator's background jobs, in-memory job state or SQLite file. So host the dashboard on Vercel and the API on Railway, Render or any Docker host. `frontend/vercel.json` configures the Vite build, single-page-app routing and security headers.
 1. Deploy the API first (Docker, as above) and note its URL, e.g. `https://simcity-api.up.railway.app`.

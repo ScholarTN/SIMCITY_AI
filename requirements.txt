@@ -1,0 +1,2 @@
+# Root requirements for platforms that auto-detect Python (e.g. Infrlo): installs the API's pinned dependencies.
+-r backend/requirements.txt
