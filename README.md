@@ -85,7 +85,7 @@ In production a single container serves the built frontend and the API on one po
 | Frontend | React 18, TypeScript 5, Vite 8, Tailwind CSS 3, shadcn/ui-style components on Radix UI, Mapbox GL JS 1.13 + Mapbox GL Draw, Recharts, Lucide icons, React Router 7 |
 | Testing | pytest, httpx/TestClient; Vitest 5, React Testing Library; Playwright (end-to-end checks and screenshots) |
 | Security tooling | pip-audit, npm audit, bandit, executable HTTP security checks |
-| Deployment | Docker (multi-stage, non-root), docker-compose, Render blueprint (`render.yaml`) |
+| Deployment | Docker (multi-stage, non-root), docker-compose, Render blueprint (`render.yaml`), Railway config (`railway.json`) |
 
 Mapbox GL JS 1.13 is the last BSD-licensed release and needs no access token. Without `VITE_MAPBOX_TOKEN` the map uses a self-contained dark background (no third-party tiles); with a token it uses the Mapbox dark basemap.
 
@@ -240,6 +240,12 @@ docker compose up --build                     # persists runs in a named volume
 The image builds the frontend, installs the API, runs as a non-root user and exposes a health check (`/api/health`). It honours `PORT`, so it runs unchanged on platforms such as Render.
 
 **Render**: `render.yaml` is a Blueprint. In the Render dashboard choose *New → Blueprint*, connect this repository and apply; set `SIMCITY_CORS_ORIGINS` to the service URL. The Starter plan or larger is recommended (10,000-agent runs need more than 512 MB).
+
+**Railway**: `railway.json` tells Railway to build the `Dockerfile` and to wait for `/api/health` before switching traffic.
+1. In Railway choose *New Project → Deploy from GitHub repo* and pick this repository and branch (or run `railway up` from the repository root with the Railway CLI).
+2. Under *Settings → Networking* click *Generate Domain*. Railway sets `PORT`; the image listens on it.
+3. Optional variables: `SIMCITY_CORS_ORIGINS` (only needed if another site calls the API; the dashboard itself is same-origin), `SIMCITY_MAX_CONCURRENT_JOBS=1` on small plans, and `VITE_MAPBOX_TOKEN` for the Mapbox basemap (a build-time variable).
+4. Saved scenarios live in `/app/var` and are lost on redeploy unless you attach a volume at `/app/var`. Railway mounts volumes as root, so with a volume also set `RAILWAY_RUN_UID=0`.
 
 ## 18. API documentation
 
