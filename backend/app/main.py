@@ -56,8 +56,8 @@ limiter = RateLimiter()
 SIM_PATHS = {"/api/simulation/run", "/api/scenarios"}
 
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
-       "img-src 'self' data: blob: https://*.basemaps.cartocdn.com https://api.mapbox.com https://*.tiles.mapbox.com; "
-       "connect-src 'self' https://*.basemaps.cartocdn.com https://api.mapbox.com https://*.tiles.mapbox.com "
+       "img-src 'self' data: blob: https://api.mapbox.com https://*.tiles.mapbox.com; "
+       "connect-src 'self' https://api.mapbox.com https://*.tiles.mapbox.com "
        "https://events.mapbox.com; worker-src blob:; child-src blob:; font-src 'self' data:; "
        "frame-ancestors 'none'; base-uri 'self'; form-action 'self'")
 
