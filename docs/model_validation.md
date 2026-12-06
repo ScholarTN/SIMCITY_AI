@@ -1,6 +1,6 @@
 # Model validation report
 
-Generated 2026-12-06 17:20 UTC by `backend/validation/validate.py` (20 seeds × 2,000 household agents for the back-tests; runtime 401 s). All numbers below are produced by that script; re-running it with the same arguments reproduces them exactly (deterministic seeds).
+Generated 2026-12-06 17:30 UTC by `backend/validation/validate.py` (20 seeds × 2,000 household agents for the back-tests; runtime 433 s). All numbers below are produced by that script; re-running it with the same arguments reproduces them exactly (deterministic seeds).
 
 > **How to read this.** SimCity AI is a scenario model, not a forecasting system. The checks below test whether its mechanisms reproduce *held-out* observations better than simple baselines. They do not show that individual zone predictions are accurate. Where the model does not beat a naive baseline this is stated plainly.
 
