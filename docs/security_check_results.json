@@ -1,0 +1,148 @@
+{
+ "run_at": "2026-12-06 17:30 UTC",
+ "base": "http://127.0.0.1:8001",
+ "passed": 28,
+ "total": 28,
+ "checks": [
+  {
+   "check": "security headers present",
+   "result": "PASS",
+   "evidence": "nosniff=nosniff frame=DENY referrer=strict-origin-when-cross-origin"
+  },
+  {
+   "check": "content security policy on app pages",
+   "result": "PASS",
+   "evidence": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.mapbox.c"
+  },
+  {
+   "check": "CORS rejects unknown origin",
+   "result": "PASS",
+   "evidence": "status=400 allow-origin=None"
+  },
+  {
+   "check": "CORS allows configured origin",
+   "result": "PASS",
+   "evidence": "allow-origin=http://localhost:5173"
+  },
+  {
+   "check": "SQL injection in query parameter rejected",
+   "result": "PASS",
+   "evidence": "422 {\"error\":\"validation_error\",\"message\":\"request validation failed\",\"details\":[{\"loc\":[\"query\",\"job_id\"],\"msg\":\"String sho"
+  },
+  {
+   "check": "SQL injection in policy name rejected by input validation",
+   "result": "PASS",
+   "evidence": "422 {\"error\":\"validation_error\",\"message\":\"request validation failed\",\"details\":[{\"loc\":[\"body\",\"name\"],\"msg\":\"String should"
+  },
+  {
+   "check": "policies table intact after injection attempt",
+   "result": "PASS",
+   "evidence": "200"
+  },
+  {
+   "check": "injection in zone id rejected",
+   "result": "PASS",
+   "evidence": "422"
+  },
+  {
+   "check": "polygon outside NYC rejected",
+   "result": "PASS",
+   "evidence": "422 {\"error\":\"invalid_policy\",\"message\":\"geometry must lie within New York City (lon/lat, EPSG:4326)\"}"
+  },
+  {
+   "check": "self-intersecting polygon rejected",
+   "result": "PASS",
+   "evidence": "422 {\"error\":\"invalid_policy\",\"message\":\"geometry is invalid (e.g. self-intersecting polygon)\"}"
+  },
+  {
+   "check": "polygon vertex limit enforced",
+   "result": "PASS",
+   "evidence": "422 {\"error\":\"invalid_policy\",\"message\":\"geometry has 601 vertices; max 500\"}"
+  },
+  {
+   "check": "geometry type checked per intervention",
+   "result": "PASS",
+   "evidence": "422"
+  },
+  {
+   "check": "unknown intervention type rejected",
+   "result": "PASS",
+   "evidence": "422"
+  },
+  {
+   "check": "agent count limit enforced",
+   "result": "PASS",
+   "evidence": "422 {\"error\":\"validation_error\",\"message\":\"request validation failed\",\"details\":[{\"loc\":[\"body\",\"params\",\"n_households\"],\"ms"
+  },
+  {
+   "check": "simulation length limit enforced",
+   "result": "PASS",
+   "evidence": "422"
+  },
+  {
+   "check": "unknown fields rejected (strict schemas)",
+   "result": "PASS",
+   "evidence": "422"
+  },
+  {
+   "check": "oversized request body rejected",
+   "result": "PASS",
+   "evidence": "413"
+  },
+  {
+   "check": "malformed JSON returns clean error",
+   "result": "PASS",
+   "evidence": "422 {\"error\":\"validation_error\",\"message\":\"request validation failed\",\"details\":[{\"loc\":[\"body\",\"1\"],\"ms"
+  },
+  {
+   "check": "unknown job returns clean 404",
+   "result": "PASS",
+   "evidence": "404 {\"error\":\"no_results\",\"message\":\"results not found for this job\"}"
+  },
+  {
+   "check": "export of unknown job returns clean error",
+   "result": "PASS",
+   "evidence": "404"
+  },
+  {
+   "check": "export format restricted",
+   "result": "PASS",
+   "evidence": "422"
+  },
+  {
+   "check": "path traversal blocked (/../../etc/passwd)",
+   "result": "PASS",
+   "evidence": "200 len=600"
+  },
+  {
+   "check": "path traversal blocked (/%2e%2e/%2e%2e/etc/passwd)",
+   "result": "PASS",
+   "evidence": "200 len=600"
+  },
+  {
+   "check": "path traversal blocked (/assets/../../backend/app/main.py)",
+   "result": "PASS",
+   "evidence": "200 len=600"
+  },
+  {
+   "check": "path traversal blocked (/..%2f..%2fbackend%2fapp%2fcore%2fconfig.py)",
+   "result": "PASS",
+   "evidence": "200 len=600"
+  },
+  {
+   "check": "no credentials or .env files tracked in git",
+   "result": "PASS",
+   "evidence": "pattern hits=[] env files=[] (98 files scanned)"
+  },
+  {
+   "check": "API rate limit enforced",
+   "result": "PASS",
+   "evidence": "first 429 after 21 requests (limit 40/min)"
+  },
+  {
+   "check": "health endpoint exempt from rate limit",
+   "result": "PASS",
+   "evidence": "200"
+  }
+ ]
+}

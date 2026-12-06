@@ -76,6 +76,7 @@ class SimCityModel(mesa.Model):
         self.zone_history: list[list[dict]] = []
         self.datacollector = mesa.DataCollector(model_reporters=self._reporters())
         self._reset_counters()
+        self.zone_asc = np.zeros(len(self.rent))
         # equilibrate travel times, congestion and mode choice before the start year
         for _ in range(4):
             self._assign_trips()
@@ -83,8 +84,55 @@ class SimCityModel(mesa.Model):
             for wk in self.agents_by_type[WorkerAgent]:
                 wk.choose_mode()
         self._assign_trips()
+        self._calibrate_zone_constants()
         self.collect()
         self._baseline_snapshot()
+
+    def _calibrate_zone_constants(self, iters: int = 30, reps: int = 4) -> None:
+        """Calibrate zone-specific constants of the residential location choice model.
+
+        Standard base-year calibration of discrete-choice land-use models: the constants
+        absorb unobserved zone attributes (housing quality, schools, safety, ...). They are set
+        so that, at base-year conditions, the expected number of voluntary movers entering each
+        zone equals the number leaving it, i.e. the observed ACS 2019-2023 distribution of
+        households is a steady state of the choice model. Without them year 1 shows an artificial
+        reshuffle between boroughs. Only base-year data are used; the constants are then held
+        fixed while policies and markets change.
+        """
+        res = np.flatnonzero(self.residential & (self.occupied > 0))
+        if res.size < 2:
+            return
+        pos = {int(z): i for i, z in enumerate(res)}
+        hh = [h for h in sorted(self.agents_by_type[HouseholdAgent], key=lambda a: a.unique_id) if h.zone in pos]
+        rng = np.random.default_rng(self.params.seed + 7919)
+        if len(hh) > 2000:
+            hh = [hh[i] for i in rng.choice(len(hh), 2000, replace=False)]
+        self.zone_asc[:] = 0.0
+        U = np.vstack([self._zone_utility(h, res)[0] for h in hh])        # households x zones
+        cur = np.array([pos[h.zone] for h in hh])
+        rows = np.arange(len(hh))
+        vac = np.maximum(self.units[res] - self.occupied[res], 0.5)
+        logw = np.log(vac / vac.sum())
+        k = min(15, res.size)
+        thr = self.params.move_threshold / max(self.params.relocation_sensitivity, 0.05)
+        asc = np.zeros(res.size)
+        for _ in range(iters):
+            inflow = np.zeros(res.size)
+            outflow = np.zeros(res.size)
+            for _r in range(reps):
+                # candidate sets sampled by vacancy (Gumbel top-k) and choice as in choose_zone
+                keys = logw[None, :] + rng.gumbel(size=U.shape)
+                cand = np.argpartition(-keys, k - 1, axis=1)[:, :k]
+                uu = np.take_along_axis(U + asc[None, :], cand, axis=1) + rng.gumbel(0, 0.1, size=cand.shape)
+                j = np.argmax(uu, axis=1)
+                dest = cand[rows, j]
+                gain = uu[rows, j] - (U[rows, cur] + asc[cur])
+                mv = (gain >= thr) & (dest != cur)
+                inflow += np.bincount(dest[mv], minlength=res.size)
+                outflow += np.bincount(cur[mv], minlength=res.size)
+            asc = np.clip(asc + 0.3 * np.log((outflow + 1.0) / (inflow + 1.0)), -4.0, 4.0)
+        w = self.occupied[res]
+        self.zone_asc[res] = asc - np.average(asc, weights=w)
 
     # ======================================================================= setup
     def _init_environment(self) -> None:
@@ -423,7 +471,7 @@ class SimCityModel(mesa.Model):
         dev = self.new_units_year[zones] / np.maximum(self.units[zones], 1e-9) * 5 + \
             self.openings_by_zone_prev[zones] * 0.05
         u = (-4.0 * np.maximum(burden - 0.25, 0) - 1.2 * commute / 60.0 + 0.8 * h.transit_pref * self.access[zones]
-             + 0.3 * amen + dens_term + np.clip(dev, 0, 0.5))
+             + 0.3 * amen + dens_term + np.clip(dev, 0, 0.5) + self.zone_asc[zones])
         return u, burden
 
     def choose_zone(self, h: HouseholdAgent, forced: bool) -> tuple[int | None, float]:

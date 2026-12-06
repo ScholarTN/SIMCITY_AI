@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import logging
 import time
+from contextlib import asynccontextmanager
 from collections import defaultdict, deque
 from pathlib import Path
 
@@ -21,7 +22,16 @@ from app.sim.citydata import load_city
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("simcity")
 
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    db.init_db()
+    load_city()  # warm the geographic cache
+    log.info("SimCity AI ready: %d zones loaded", load_city().n)
+    yield
+
+
 app = FastAPI(
+    lifespan=lifespan,
     title="SimCity AI API",
     version="1.0.0",
     description="Agent-based urban planning simulator for New York City. All projections are modelled scenarios, "
@@ -103,13 +113,6 @@ async def validation_exc(_: Request, exc: RequestValidationError):
 async def unhandled(_: Request, exc: Exception):
     log.exception("unhandled error: %s", exc)
     return JSONResponse({"error": "internal_error", "message": "an unexpected error occurred"}, status_code=500)
-
-
-@app.on_event("startup")
-def startup() -> None:
-    db.init_db()
-    load_city()  # warm the geographic cache
-    log.info("SimCity AI ready: %d zones loaded", load_city().n)
 
 
 app.include_router(router)

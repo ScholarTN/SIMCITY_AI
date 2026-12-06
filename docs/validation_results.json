@@ -1,0 +1,795 @@
+{
+ "generated_at": "2026-12-06 17:20 UTC",
+ "config": {
+  "seeds": 20,
+  "agents": 2000,
+  "sens_seeds": 5,
+  "sens_agents": 1000,
+  "default_params": {
+   "n_households": 1000,
+   "years": 5,
+   "seed": 42,
+   "population_growth": 0.004,
+   "economic_growth": 0.02,
+   "wage_inflation": 0.025,
+   "rent_inflation": 0.03,
+   "rental_price_elasticity": 0.6,
+   "housing_development_rate": 0.012,
+   "construction_cost_per_unit": 380000.0,
+   "cap_rate": 0.05,
+   "affordable_share": 0.2,
+   "relocation_sensitivity": 1.0,
+   "base_mobility": 0.1,
+   "move_threshold": 0.15,
+   "transportation_investment": 0.0,
+   "target_vacancy": 0.035,
+   "access_capitalization": 0.25,
+   "renter_passthrough": 0.75,
+   "churn_out": 0.03,
+   "rezoning_buildout_rate": 0.15
+  }
+ },
+ "rent": {
+  "calibration": {
+   "window": "2015-2019",
+   "annual_growth": [
+    0.026458440096909543,
+    0.027439998616584246,
+    0.021241474358199595,
+    0.03613740873548811
+   ],
+   "drift_estimate": 0.02781933045179537
+  },
+  "validation": {
+   "window": "2021-2023",
+   "observed": [
+    0.13093070821326616,
+    0.05876053325442973
+   ],
+   "candidates": {
+    "calibrated_2015_2019": 0.02781933045179537,
+    "model_default": 0.03,
+    "zero_drift": 0.0
+   },
+   "mean_abs_error": {
+    "calibrated_2015_2019": 0.06702629028205258,
+    "model_default": 0.06484562073384795,
+    "zero_drift": 0.09484562073384795
+   },
+   "chosen": "model_default",
+   "chosen_value": 0.03
+  },
+  "test": {
+   "2024": {
+    "horizon_years": 1,
+    "zones_compared": 173,
+    "abm": {
+     "n": 173,
+     "mae": 0.03098907751715669,
+     "rmse": 0.04479250388907947,
+     "r2": -0.4526638743339917,
+     "bias": -0.02294374566006066,
+     "spearman": 0.31918452822670446,
+     "pearson": 0.22005596118397883
+    },
+    "baseline_uniform_drift": {
+     "n": 173,
+     "mae": 0.03212522996504713,
+     "rmse": 0.04599619776406893,
+     "r2": -0.531786795412313,
+     "bias": -0.027101388790676202,
+     "spearman": NaN,
+     "pearson": NaN
+    },
+    "baseline_persistence": {
+     "n": 169,
+     "mae": 0.024760671783617606,
+     "rmse": 0.03925649752520049,
+     "r2": -0.14872864516770434,
+     "bias": 0.0026375580517855853,
+     "spearman": 0.5446185938362733,
+     "pearson": 0.2622862456428176
+    },
+    "citywide": {
+     "observed_growth": 0.05095068362648087,
+     "simulated_growth": {
+      "mean": 0.03313366348420761,
+      "sd": 0.0027656602063270137,
+      "n": 20,
+      "ci95_mean": [
+       0.03183929466438428,
+       0.034428032304030944
+      ],
+      "p2.5": 0.02866876529984811,
+      "p97.5": 0.03729589815235607
+     },
+     "abs_error": 0.01781702014227326
+    }
+   },
+   "2025": {
+    "horizon_years": 2,
+    "zones_compared": 173,
+    "abm": {
+     "n": 173,
+     "mae": 0.061996474538812636,
+     "rmse": 0.08069716412090393,
+     "r2": -0.6474671208292266,
+     "bias": -0.0451395478849468,
+     "spearman": 0.33171962358648505,
+     "pearson": 0.21683551563767475
+    },
+    "baseline_uniform_drift": {
+     "n": 173,
+     "mae": 0.06629602803012101,
+     "rmse": 0.08500122667232977,
+     "r2": -0.8278922709067047,
+     "bias": -0.05720537132319996,
+     "spearman": NaN,
+     "pearson": NaN
+    },
+    "baseline_persistence": {
+     "n": 169,
+     "mae": 0.04857285292174141,
+     "rmse": 0.06826706223216253,
+     "r2": -0.43573578728470674,
+     "bias": 0.004227697480795168,
+     "spearman": 0.4358941846572013,
+     "pearson": 0.26419385285906016
+    },
+    "citywide": {
+     "observed_growth": 0.10726872634078537,
+     "simulated_growth": {
+      "mean": 0.07022267042565787,
+      "sd": 0.00600551277937624,
+      "n": 20,
+      "ci95_mean": [
+       0.06741200392697086,
+       0.07303333692434488
+      ],
+      "p2.5": 0.060046886325278055,
+      "p97.5": 0.07804526405524842
+     },
+     "abs_error": 0.037046055915127496
+    }
+   }
+  },
+  "partial_2026": {
+   "note": "2026 ZORI is a partial-year average and is reported for information only",
+   "observed_growth_2023_2026": 0.1704951927036081
+  }
+ },
+ "population": {
+  "boroughs": {
+   "Bronx County": {
+    "observed_growth_2023_2024": 0.006877215026038552,
+    "simulated_growth": -0.006830533849590531,
+    "trend_2015_2019": -0.0038060356393678774
+   },
+   "Kings County": {
+    "observed_growth_2023_2024": 0.009523563434051807,
+    "simulated_growth": 0.0047162436547981525,
+    "trend_2015_2019": -0.004718502333904362
+   },
+   "New York County": {
+    "observed_growth_2023_2024": 0.01679801179136553,
+    "simulated_growth": 0.034169802661626704,
+    "trend_2015_2019": -0.001126093352057933
+   },
+   "Queens County": {
+    "observed_growth_2023_2024": 0.00965667573981932,
+    "simulated_growth": -0.02007547620955983,
+    "trend_2015_2019": -0.005683973086333394
+   },
+   "Richmond County": {
+    "observed_growth_2023_2024": 0.006948627049925715,
+    "simulated_growth": -0.013992012105545048,
+    "trend_2015_2019": 0.002002028925049082
+   }
+  },
+  "growth_errors": {
+   "abm": {
+    "n": 5,
+    "mae": 0.017311930125998763,
+    "rmse": 0.01915882589574846,
+    "r2": -26.971716482999305,
+    "bias": -0.010363213777894295,
+    "spearman": 0.3,
+    "pearson": 0.8672451465368357
+   },
+   "baseline_trend": {
+    "n": 5,
+    "mae": 0.012627333705563081,
+    "rmse": 0.013401836939222691,
+    "r2": -12.687054453830921,
+    "bias": -0.012627333705563081,
+    "spearman": -0.19999999999999998,
+    "pearson": 0.03565167107408032
+   },
+   "baseline_zero": {
+    "n": 5,
+    "mae": 0.009960818608240185,
+    "rmse": 0.010599078746406301,
+    "r2": -7.560863522150239,
+    "bias": -0.009960818608240185
+   }
+  },
+  "level_mape_2024": {
+   "abm": 0.01714096190269703,
+   "baseline_trend": 0.01249047415873549,
+   "baseline_zero_growth": 0.009849891214410069
+  },
+  "citywide_observed_growth_2023_2024": 0.010390318640887575,
+  "note": "Levels are compared by applying simulated growth to the PEP 2023 estimate, because the model is initialised from ACS 2019-2023 5-year counts, not PEP."
+ },
+ "traffic": {
+  "zones_with_counts": 183,
+  "spearman_all": 0.23936436872733924,
+  "spearman_zone_total_volume": 0.09803727677334356,
+  "calibration_fit": {
+   "slope": 3.805782792178313,
+   "intercept": 8.890928296782405,
+   "n": 91
+  },
+  "test_log_volume": {
+   "n": 92,
+   "mae": 0.6416742850181293,
+   "rmse": 0.8907966921016913,
+   "r2": -0.04221978473656596,
+   "bias": 0.040174769554287754,
+   "spearman": 0.1758019086438415,
+   "pearson": 0.1424911291715098
+  },
+  "test_null_mean": {
+   "n": 92,
+   "mae": 0.6280735104441312,
+   "rmse": 0.8725705807142258,
+   "r2": -7.4942316474757575e-06,
+   "bias": 0.0023887048731386774
+  },
+  "note": "Observed: NYC DOT automated traffic counts (mean daily volume per counted segment, 2018+). Simulated: zone traffic generated by the commute assignment. The counts were never used to set the model, so the rank correlation is an external check."
+ },
+ "development": {
+  "zones": 198,
+  "spearman": 0.2900523513018992,
+  "top20_overlap": 5,
+  "note": "Observed: DOB NOW foundation permits since 2021 (a proxy for new construction starts). Simulated: housing units added over 3 simulated years. Units and permits are different quantities, so only rank agreement is assessed."
+ },
+ "monte_carlo": {
+  "seeds": 20,
+  "agents": 2000,
+  "years": 5,
+  "baseline_final": {
+   "population": {
+    "mean": 8509080.310875002,
+    "sd": 133762.7167705412,
+    "n": 20,
+    "ci95_mean": [
+     8446477.43238452,
+     8571683.189365484
+    ],
+    "p2.5": 8317546.284312501,
+    "p97.5": 8720285.399625
+   },
+   "avg_rent": {
+    "mean": 2278.9617173476436,
+    "sd": 28.78156419227237,
+    "n": 20,
+    "ci95_mean": [
+     2265.49153066636,
+     2292.431904028927
+    ],
+    "p2.5": 2229.9814357188147,
+    "p97.5": 2322.132239342478
+   },
+   "housing_units": {
+    "mean": 3504716.0413821926,
+    "sd": 4535.480773058649,
+    "n": 20,
+    "ci95_mean": [
+     3502593.3710403605,
+     3506838.7117240247
+    ],
+    "p2.5": 3496682.329794321,
+    "p97.5": 3512086.887390169
+   },
+   "share_cost_burdened": {
+    "mean": 0.43282919844966805,
+    "sd": 0.014055353227715256,
+    "n": 20,
+    "ci95_mean": [
+     0.4262510906517766,
+     0.4394073062475595
+    ],
+    "p2.5": 0.4084728276358944,
+    "p97.5": 0.4557694169957269
+   },
+   "displacement_rate": {
+    "mean": 0.006398737621551899,
+    "sd": 0.002165860208878118,
+    "n": 20,
+    "ci95_mean": [
+     0.005385083841505284,
+     0.007412391401598515
+    ],
+    "p2.5": 0.0036685355366326616,
+    "p97.5": 0.011277015410702137
+   },
+   "avg_commute_min": {
+    "mean": 48.90437239551188,
+    "sd": 0.5727014200431156,
+    "n": 20,
+    "ci95_mean": [
+     48.636339880354555,
+     49.1724049106692
+    ],
+    "p2.5": 48.04790468084388,
+    "p97.5": 49.97320655001844
+   },
+   "congestion_index": {
+    "mean": 0.5248654387179352,
+    "sd": 0.013764019916139736,
+    "n": 20,
+    "ci95_mean": [
+     0.5184236791069311,
+     0.5313071983289394
+    ],
+    "p2.5": 0.504408400184749,
+    "p97.5": 0.5461531994654674
+   },
+   "gentrification_risk_mean": {
+    "mean": 0.2804806852791878,
+    "sd": 0.0075767233845221976,
+    "n": 20,
+    "ci95_mean": [
+     0.2769346695817727,
+     0.2840267009766029
+    ],
+    "p2.5": 0.2680363578680203,
+    "p97.5": 0.2939347081218274
+   },
+   "employment": {
+    "mean": 3907045.6653000005,
+    "sd": 49841.570184844895,
+    "n": 20,
+    "ci95_mean": [
+     3883719.0924149035,
+     3930372.2381850975
+    ],
+    "p2.5": 3834490.5054,
+    "p97.5": 3992770.0836750004
+   }
+  },
+  "intervention_final": {
+   "population": {
+    "mean": 8504607.732525,
+    "sd": 114160.1180603069,
+    "n": 20,
+    "ci95_mean": [
+     8451179.152634177,
+     8558036.312415823
+    ],
+    "p2.5": 8295763.1712375,
+    "p97.5": 8694733.7251625
+   },
+   "avg_rent": {
+    "mean": 2229.9473529172305,
+    "sd": 28.908912046567877,
+    "n": 20,
+    "ci95_mean": [
+     2216.4175656055104,
+     2243.4771402289507
+    ],
+    "p2.5": 2171.3512302215495,
+    "p97.5": 2269.279985289056
+   },
+   "housing_units": {
+    "mean": 3564309.1489548944,
+    "sd": 7181.208912939466,
+    "n": 20,
+    "ci95_mean": [
+     3560948.2397281276,
+     3567670.058181661
+    ],
+    "p2.5": 3547972.8654462043,
+    "p97.5": 3572465.1930918773
+   },
+   "share_cost_burdened": {
+    "mean": 0.4204981567036755,
+    "sd": 0.01756968644759694,
+    "n": 20,
+    "ci95_mean": [
+     0.41227529032991933,
+     0.4287210230774317
+    ],
+    "p2.5": 0.38943178982161564,
+    "p97.5": 0.45162690348291334
+   },
+   "displacement_rate": {
+    "mean": 0.00547976911188421,
+    "sd": 0.0019596392534965952,
+    "n": 20,
+    "ci95_mean": [
+     0.004562629709861827,
+     0.006396908513906593
+    ],
+    "p2.5": 0.0029137819281736125,
+    "p97.5": 0.00858293131322729
+   },
+   "avg_commute_min": {
+    "mean": 48.659338441602834,
+    "sd": 0.45622246387114385,
+    "n": 20,
+    "ci95_mean": [
+     48.44581975597875,
+     48.87285712722692
+    ],
+    "p2.5": 47.93127678961011,
+    "p97.5": 49.406294760626665
+   },
+   "congestion_index": {
+    "mean": 0.5248073449679839,
+    "sd": 0.019729980276184344,
+    "n": 20,
+    "ci95_mean": [
+     0.5155734299603487,
+     0.534041259975619
+    ],
+    "p2.5": 0.4958824887233823,
+    "p97.5": 0.563487183445634
+   },
+   "gentrification_risk_mean": {
+    "mean": 0.2875006818181818,
+    "sd": 0.009350917191663788,
+    "n": 20,
+    "ci95_mean": [
+     0.2831243178592434,
+     0.29187704577712015
+    ],
+    "p2.5": 0.2761888888888889,
+    "p97.5": 0.3098719444444444
+   },
+   "employment": {
+    "mean": 3906548.7121500014,
+    "sd": 54507.68801523295,
+    "n": 20,
+    "ci95_mean": [
+     3881038.32889823,
+     3932059.0954017728
+    ],
+    "p2.5": 3794568.6023500003,
+    "p97.5": 3983286.5610625003
+   }
+  },
+  "paired_effect": {
+   "population": {
+    "mean": -4472.578350000037,
+    "sd": 91015.45605332463,
+    "n": 20,
+    "ci95_mean": [
+     -47069.12298983504,
+     38123.96628983496
+    ],
+    "p2.5": -188303.8310875004,
+    "p97.5": 136413.63967499998,
+    "significant_at_95": false,
+    "cv_baseline": 0.015719996977768116
+   },
+   "avg_rent": {
+    "mean": -49.014364430412726,
+    "sd": 16.851265609377855,
+    "n": 20,
+    "ci95_mean": [
+     -56.90099950201011,
+     -41.127729358815344
+    ],
+    "p2.5": -83.94387484907323,
+    "p97.5": -27.526478790992044,
+    "significant_at_95": true,
+    "cv_baseline": 0.012629244262062298
+   },
+   "housing_units": {
+    "mean": 59593.107572701854,
+    "sd": 5202.923648300679,
+    "n": 20,
+    "ci95_mean": [
+     57158.06434979425,
+     62028.15079560946
+    ],
+    "p2.5": 48695.41970860549,
+    "p97.5": 66164.34853450503,
+    "significant_at_95": true,
+    "cv_baseline": 0.0012941079161637138
+   },
+   "share_cost_burdened": {
+    "mean": -0.012331041745992468,
+    "sd": 0.011327798521200494,
+    "n": 20,
+    "ci95_mean": [
+     -0.01763261464693656,
+     -0.0070294688450483755
+    ],
+    "p2.5": -0.03210914143509007,
+    "p97.5": 0.007279790326793066,
+    "significant_at_95": true,
+    "cv_baseline": 0.032473209473989996
+   },
+   "displacement_rate": {
+    "mean": -0.0009189685096676895,
+    "sd": 0.003115858131666019,
+    "n": 20,
+    "ci95_mean": [
+     -0.002377235003648041,
+     0.0005392979843126621
+    ],
+    "p2.5": -0.00742108421362799,
+    "p97.5": 0.003197114167138074,
+    "significant_at_95": false,
+    "cv_baseline": 0.3384824221551418
+   },
+   "avg_commute_min": {
+    "mean": -0.2450339539090372,
+    "sd": 0.6221510810094851,
+    "n": 20,
+    "ci95_mean": [
+     -0.5362096227912028,
+     0.046141714973128356
+    ],
+    "p2.5": -1.5229482129073222,
+    "p97.5": 0.6304440747157901,
+    "significant_at_95": false,
+    "cv_baseline": 0.011710638374242268
+   },
+   "congestion_index": {
+    "mean": -5.8093749951346196e-05,
+    "sd": 0.018414367084846346,
+    "n": 20,
+    "ci95_mean": [
+     -0.008676282830764217,
+     0.008560095330861524
+    ],
+    "p2.5": -0.02950470064807781,
+    "p97.5": 0.03243210016494574,
+    "significant_at_95": false,
+    "cv_baseline": 0.026223902167687926
+   },
+   "gentrification_risk_mean": {
+    "mean": 0.007019996538994,
+    "sd": 0.011979094012636665,
+    "n": 20,
+    "ci95_mean": [
+     0.0014136079652214383,
+     0.012626385112766562
+    ],
+    "p2.5": -0.008607109290878311,
+    "p97.5": 0.02953696982515505,
+    "significant_at_95": true,
+    "cv_baseline": 0.02701335165728221
+   },
+   "employment": {
+    "mean": -496.953149999911,
+    "sd": 37165.64867238766,
+    "n": 20,
+    "ci95_mean": [
+     -17891.012152618696,
+     16897.105852618875
+    ],
+    "p2.5": -57522.32711249976,
+    "p97.5": 60752.52258749994,
+    "significant_at_95": false,
+    "cv_baseline": 0.012756843521821964
+   }
+  }
+ },
+ "sensitivity": {
+  "seeds": 5,
+  "agents": 1000,
+  "reference": {
+   "avg_rent": 2241.6729564932566,
+   "share_cost_burdened": 0.43842792269004177,
+   "displacement_rate": 0.009154940328020798,
+   "housing_units": 3501689.2668475085,
+   "avg_commute_min": 49.34609192251052,
+   "gentrification_risk_mean": 0.2922188190199938
+  },
+  "parameters": {
+   "rental_price_elasticity": {
+    "default": 0.6,
+    "-50%": {
+     "avg_rent": -0.011375259328534471,
+     "share_cost_burdened": -0.004137257823092519,
+     "displacement_rate": -0.5637728858952665,
+     "housing_units": -0.001608589741707128,
+     "avg_commute_min": -0.008700739181328966,
+     "gentrification_risk_mean": -0.11089920836525347
+    },
+    "+50%": {
+     "avg_rent": 0.004435869779956594,
+     "share_cost_burdened": -0.040635227895056476,
+     "displacement_rate": -0.055998194055459714,
+     "housing_units": 0.0008924699920872178,
+     "avg_commute_min": -0.0033941052991146824,
+     "gentrification_risk_mean": 0.05125589079132072
+    },
+    "max_abs_rel_change": {
+     "avg_rent": 0.011375259328534471,
+     "share_cost_burdened": 0.040635227895056476,
+     "displacement_rate": 0.5637728858952665,
+     "housing_units": 0.001608589741707128,
+     "avg_commute_min": 0.008700739181328966,
+     "gentrification_risk_mean": 0.11089920836525347
+    }
+   },
+   "rent_inflation": {
+    "default": 0.03,
+    "-50%": {
+     "avg_rent": -0.07257789752977005,
+     "share_cost_burdened": -0.07747226531844872,
+     "displacement_rate": -0.5624123227944668,
+     "housing_units": -0.0024026707490524056,
+     "avg_commute_min": -0.011631377392384526,
+     "gentrification_risk_mean": 0.006410440392289421
+    },
+    "+50%": {
+     "avg_rent": 0.05658523477387918,
+     "share_cost_burdened": 0.006086737524151144,
+     "displacement_rate": 0.16470962728784,
+     "housing_units": 0.0016962645589341833,
+     "avg_commute_min": -0.005676878284748182,
+     "gentrification_risk_mean": 0.011333775190910547
+    },
+    "max_abs_rel_change": {
+     "avg_rent": 0.07257789752977005,
+     "share_cost_burdened": 0.07747226531844872,
+     "displacement_rate": 0.5624123227944668,
+     "housing_units": 0.0024026707490524056,
+     "avg_commute_min": 0.011631377392384526,
+     "gentrification_risk_mean": 0.011333775190910547
+    }
+   },
+   "housing_development_rate": {
+    "default": 0.012,
+    "-50%": {
+     "avg_rent": 0.004084701472719828,
+     "share_cost_burdened": -0.01949463105182695,
+     "displacement_rate": 0.17754565321161103,
+     "housing_units": -0.009400511876945093,
+     "avg_commute_min": -0.005290744982545834,
+     "gentrification_risk_mean": 0.0318210431718115
+    },
+    "+50%": {
+     "avg_rent": -0.017125270884794343,
+     "share_cost_burdened": -0.033618955724978805,
+     "displacement_rate": -0.34317622408030185,
+     "housing_units": 0.007828488949325871,
+     "avg_commute_min": -0.0009540597060870999,
+     "gentrification_risk_mean": 0.002104360360603516
+    },
+    "max_abs_rel_change": {
+     "avg_rent": 0.017125270884794343,
+     "share_cost_burdened": 0.033618955724978805,
+     "displacement_rate": 0.34317622408030185,
+     "housing_units": 0.009400511876945093,
+     "avg_commute_min": 0.005290744982545834,
+     "gentrification_risk_mean": 0.0318210431718115
+    }
+   },
+   "relocation_sensitivity": {
+    "default": 1.0,
+    "-50%": {
+     "avg_rent": 0.0018609679684187825,
+     "share_cost_burdened": -0.0105621129090661,
+     "displacement_rate": 0.019093718054114094,
+     "housing_units": 0.0003743700025284164,
+     "avg_commute_min": 0.05051437939244147,
+     "gentrification_risk_mean": -0.03181328115709041
+    },
+    "+50%": {
+     "avg_rent": -0.005154964040497348,
+     "share_cost_burdened": -0.023837280462729975,
+     "displacement_rate": -0.21350096858544418,
+     "housing_units": 1.2871695914191519e-05,
+     "avg_commute_min": -0.0629242530521416,
+     "gentrification_risk_mean": 0.0026486091206365104
+    },
+    "max_abs_rel_change": {
+     "avg_rent": 0.005154964040497348,
+     "share_cost_burdened": 0.023837280462729975,
+     "displacement_rate": 0.21350096858544418,
+     "housing_units": 0.0003743700025284164,
+     "avg_commute_min": 0.0629242530521416,
+     "gentrification_risk_mean": 0.03181328115709041
+    }
+   },
+   "access_capitalization": {
+    "default": 0.25,
+    "-50%": {
+     "avg_rent": 0.0,
+     "share_cost_burdened": 0.0,
+     "displacement_rate": 0.0,
+     "housing_units": 0.0,
+     "avg_commute_min": 0.0,
+     "gentrification_risk_mean": 0.0
+    },
+    "+50%": {
+     "avg_rent": 0.0,
+     "share_cost_burdened": 0.0,
+     "displacement_rate": 0.0,
+     "housing_units": 0.0,
+     "avg_commute_min": 0.0,
+     "gentrification_risk_mean": 0.0
+    },
+    "max_abs_rel_change": {
+     "avg_rent": 0,
+     "share_cost_burdened": 0,
+     "displacement_rate": 0,
+     "housing_units": 0,
+     "avg_commute_min": 0,
+     "gentrification_risk_mean": 0
+    }
+   },
+   "population_growth": {
+    "default": 0.004,
+    "-50%": {
+     "avg_rent": -0.014290172303325119,
+     "share_cost_burdened": -0.02732672783168708,
+     "displacement_rate": -0.14369490168815197,
+     "housing_units": -0.0008514432847361102,
+     "avg_commute_min": -0.0012855478331183173,
+     "gentrification_risk_mean": 0.0010709258269529793
+    },
+    "+50%": {
+     "avg_rent": 0.00677886505942164,
+     "share_cost_burdened": -0.02804780330348862,
+     "displacement_rate": 0.10264930742636247,
+     "housing_units": 0.0009045323021956167,
+     "avg_commute_min": 0.0029241153349125297,
+     "gentrification_risk_mean": 0.009650522297621773
+    },
+    "max_abs_rel_change": {
+     "avg_rent": 0.014290172303325119,
+     "share_cost_burdened": 0.02804780330348862,
+     "displacement_rate": 0.14369490168815197,
+     "housing_units": 0.0009045323021956167,
+     "avg_commute_min": 0.0029241153349125297,
+     "gentrification_risk_mean": 0.009650522297621773
+    }
+   },
+   "base_mobility": {
+    "default": 0.1,
+    "-50%": {
+     "avg_rent": -0.0008831037368177898,
+     "share_cost_burdened": -0.041430045155574066,
+     "displacement_rate": -0.15006615705840948,
+     "housing_units": 0.00042041527649310694,
+     "avg_commute_min": 0.05529517757059108,
+     "gentrification_risk_mean": 0.014213037741443071
+    },
+    "+50%": {
+     "avg_rent": -0.006432018520317998,
+     "share_cost_burdened": -0.036655482451880175,
+     "displacement_rate": -0.18792841342153202,
+     "housing_units": -2.0488802567458872e-05,
+     "avg_commute_min": -0.05407489810893143,
+     "gentrification_risk_mean": 0.0038140048129667063
+    },
+    "max_abs_rel_change": {
+     "avg_rent": 0.006432018520317998,
+     "share_cost_burdened": 0.041430045155574066,
+     "displacement_rate": 0.18792841342153202,
+     "housing_units": 0.00042041527649310694,
+     "avg_commute_min": 0.05529517757059108,
+     "gentrification_risk_mean": 0.014213037741443071
+    }
+   }
+  }
+ },
+ "runtime_s": 400.7994990348816,
+ "conclusions": [
+  "Zone rent growth 2023\u21922024: ABM MAE 3.10% vs uniform drift 3.21% and persistence 2.48% \u2014 best: persistence. Zone-level R\u00b2 of the ABM = -0.45.",
+  "Zone rent growth 2023\u21922025: ABM MAE 6.20% vs uniform drift 6.63% and persistence 4.86% \u2014 best: persistence. Zone-level R\u00b2 of the ABM = -0.65.",
+  "Borough population growth 2023\u219224: ABM MAE 1.73% vs 2015\u201319 trend 1.26% and zero-growth 1.00%.",
+  "Traffic intensity ranks agree with DOT counts with Spearman \u03c1 = 0.24; development ranks agree with DOB permits with \u03c1 = 0.29.",
+  "Intervention effects distinguishable from seed noise at 95%: avg_rent, housing_units, share_cost_burdened, gentrification_risk_mean.",
+  "The model is suitable for comparing scenarios under identical assumptions; it is not validated for point forecasts of individual neighbourhoods."
+ ]
+}
