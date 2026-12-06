@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import sys
 import time
 from datetime import datetime, timezone
@@ -23,6 +24,15 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"
 MANIFEST = RAW / "manifest.json"
 UA = {"User-Agent": "simcity-ai-data-pipeline/1.0 (research prototype)"}
+
+
+def _headers(url: str) -> dict:
+    """Request headers; adds the optional Socrata app token for NYC Open Data (from the environment)."""
+    h = dict(UA)
+    token = os.environ.get("NYC_OPEN_DATA_APP_TOKEN", "").strip()
+    if token and "data.cityofnewyork.us" in url:
+        h["X-App-Token"] = token
+    return h
 
 
 def _sha256(path: Path) -> str:
@@ -42,9 +52,9 @@ def fetch(src: Source, force: bool = False, retries: int = 4) -> dict:
     for attempt in range(retries):
         try:
             if src.method == "POST":
-                r = requests.post(src.url, data={"data": src.data}, headers=UA, timeout=300, stream=True)
+                r = requests.post(src.url, data={"data": src.data}, headers=_headers(src.url), timeout=300, stream=True)
             else:
-                r = requests.get(src.url, headers=UA, timeout=300, stream=True)
+                r = requests.get(src.url, headers=_headers(src.url), timeout=300, stream=True)
             r.raise_for_status()
             tmp = out.with_suffix(out.suffix + ".part")
             with tmp.open("wb") as f:

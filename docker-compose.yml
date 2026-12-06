@@ -1,0 +1,25 @@
+services:
+  simcity:
+    build:
+      context: .
+      args:
+        VITE_MAPBOX_TOKEN: ${VITE_MAPBOX_TOKEN:-}
+    image: simcity-ai:latest
+    ports:
+      - "8000:8000"
+    environment:
+      SIMCITY_ENV: production
+      SIMCITY_CORS_ORIGINS: ${SIMCITY_CORS_ORIGINS:-http://localhost:8000}
+      SIMCITY_MAX_AGENTS: ${SIMCITY_MAX_AGENTS:-10000}
+      SIMCITY_MAX_CONCURRENT_JOBS: ${SIMCITY_MAX_CONCURRENT_JOBS:-2}
+    volumes:
+      - simcity-var:/app/var   # runs, scenarios and exports survive restarts
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 2g
+
+volumes:
+  simcity-var:

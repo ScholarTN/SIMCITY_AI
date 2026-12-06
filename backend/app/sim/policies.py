@@ -13,7 +13,7 @@ import numpy as np
 from pyproj import Transformer
 from shapely.geometry import LineString, Point, shape
 from shapely.geometry.base import BaseGeometry
-from shapely.ops import transform
+import shapely
 
 from app.core.config import settings
 
@@ -46,7 +46,11 @@ PARAM_SPECS: dict[str, dict[str, tuple[float, float, float]]] = {
 NYC_BOUNDS = (-74.30, 40.45, -73.65, 40.95)  # lon/lat envelope incl. margin
 SQFT_PER_UNIT = 950.0
 SQFT_PER_JOB_COMMERCIAL = 300.0
-_to_metric = Transformer.from_crs("EPSG:4326", "EPSG:32618", always_xy=True).transform
+_transformer = Transformer.from_crs("EPSG:4326", "EPSG:32618", always_xy=True)
+
+
+def _to_metric_geom(geom: BaseGeometry) -> BaseGeometry:
+    return shapely.transform(geom, lambda xy: np.column_stack(_transformer.transform(xy[:, 0], xy[:, 1])))
 
 
 class PolicyValidationError(ValueError):
@@ -81,7 +85,7 @@ def validate_geometry(geojson: dict[str, Any], policy_type: str) -> BaseGeometry
         raise PolicyValidationError("geometry must lie within New York City (lon/lat, EPSG:4326)")
     if not geom.is_valid:
         raise PolicyValidationError("geometry is invalid (e.g. self-intersecting polygon)")
-    metric = transform(_to_metric, geom)
+    metric = _to_metric_geom(geom)
     if geom.geom_type in ("Polygon", "MultiPolygon"):
         area_km2 = metric.area / 1e6
         if area_km2 < 0.005 or area_km2 > 150:
