@@ -158,6 +158,22 @@ Full description: [`docs/methodology.md`](docs/methodology.md).
 
 Interpretation: the model is useful for comparing scenarios under identical assumptions; it is **not** validated for point forecasts of individual neighbourhoods.
 
+### Tolerance accuracy and the machine-learning rent-pressure classifier
+
+`backend/ml/abm_hit_rate.py` reports the share of neighbourhoods whose simulated rent growth falls within a fixed tolerance of the observed Zillow growth (tolerances set in advance). One year ahead (2023→24, 173 zones): **81.5% within ±5 pp** and 63.6% within ±3 pp, against 76.9% / 56.6% for uniform drift and 89.0% / 76.3% for persistence.
+
+`backend/ml/train_rent_pressure.py` trains a supervised classifier (scikit-learn) that predicts whether a neighbourhood's next-year rent growth is above the citywide median, from 21 features known at the end of the prior year. The split is by time: train 2019–22, validate 2023, test 2024–25. Logistic regression, random forest and gradient boosting are compared; hyper-parameters are chosen on 2023 only.
+
+| Model (test 2024–25, 312 zone-years) | Accuracy | F1 | ROC-AUC |
+|---|---|---|---|
+| Logistic regression | 57.1% | 0.562 | 0.628 |
+| Random forest | 56.7% | 0.667 | 0.699 |
+| Gradient boosting | 65.1% | 0.689 | 0.702 |
+| Persistence rule (last year's ranking) | 70.2% | — | — |
+| Majority class | 51.6% | — | — |
+
+Gradient boosting scores 80.8% on 2024 but 50.3% on 2025; no model yet beats the persistence rule. Full log: `docs/ml/training_log.txt`; results: `docs/ml/rent_pressure_results.json`.
+
 ## 11. Limitations
 
 Key points (full list in [`docs/limitations.md`](docs/limitations.md)): ACS 5-year base mixes vintages; OSM unavailable (road capacity proxied); jobs estimated from floor area; rent regulation, NYCHA and evictions simplified; only resident commute trips modelled; behavioural parameters are assumptions with limited calibration; zone-level results are noisy at low agent counts; the gentrification index is an estimated risk indicator, not evidence of displacement; no authentication in the prototype.

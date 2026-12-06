@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-06 17:30 UTC",
+ "run_at": "2026-12-06 20:40 UTC",
  "base": "http://127.0.0.1:8001",
  "passed": 28,
  "total": 28,
@@ -132,7 +132,7 @@
   {
    "check": "no credentials or .env files tracked in git",
    "result": "PASS",
-   "evidence": "pattern hits=[] env files=[] (98 files scanned)"
+   "evidence": "pattern hits=[] env files=[] (130 files scanned)"
   },
   {
    "check": "API rate limit enforced",
