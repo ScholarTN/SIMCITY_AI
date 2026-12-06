@@ -85,7 +85,7 @@ In production a single container serves the built frontend and the API on one po
 | Frontend | React 18, TypeScript 5, Vite 8, Tailwind CSS 3, shadcn/ui-style components on Radix UI, Mapbox GL JS 1.13 + Mapbox GL Draw, Recharts, Lucide icons, React Router 7 |
 | Testing | pytest, httpx/TestClient; Vitest 5, React Testing Library; Playwright (end-to-end checks and screenshots) |
 | Security tooling | pip-audit, npm audit, bandit, executable HTTP security checks |
-| Deployment | Docker (multi-stage, non-root), docker-compose, Render blueprint (`render.yaml`), Railway config (`railway.json`) |
+| Deployment | Docker (multi-stage, non-root), docker-compose, Render blueprint (`render.yaml`), Railway config (`railway.json`), Vercel config for the dashboard (`frontend/vercel.json`) |
 
 Mapbox GL JS 1.13 is the last BSD-licensed release and needs no access token. Without `VITE_MAPBOX_TOKEN` the map uses a self-contained dark background (no third-party tiles); with a token it uses the Mapbox dark basemap.
 
@@ -246,6 +246,13 @@ The image builds the frontend, installs the API, runs as a non-root user and exp
 2. Under *Settings → Networking* click *Generate Domain*. Railway sets `PORT`; the image listens on it.
 3. Optional variables: `SIMCITY_CORS_ORIGINS` (only needed if another site calls the API; the dashboard itself is same-origin), `SIMCITY_MAX_CONCURRENT_JOBS=1` on small plans, and `VITE_MAPBOX_TOKEN` for the Mapbox basemap (a build-time variable).
 4. Saved scenarios live in `/app/var` and are lost on redeploy unless you attach a volume at `/app/var`. Railway mounts volumes as root, so with a volume also set `RAILWAY_RUN_UID=0`.
+
+**Vercel (dashboard only)**: Vercel runs short-lived serverless functions, which cannot hold the simulator's background jobs, in-memory job state or SQLite file. So host the dashboard on Vercel and the API on Railway, Render or any Docker host. `frontend/vercel.json` configures the Vite build, single-page-app routing and security headers.
+1. Deploy the API first (Docker, as above) and note its URL, e.g. `https://simcity-api.up.railway.app`.
+2. In Vercel choose *Add New → Project*, import this repository and branch, and set **Root Directory** to `frontend`.
+3. Add the environment variable `VITE_API_BASE` = the API URL (no trailing slash), and optionally `VITE_MAPBOX_TOKEN`. Deploy.
+4. On the API service set `SIMCITY_CORS_ORIGINS` to the Vercel URL (e.g. `https://simcity-ai.vercel.app`; comma-separate several, such as preview URLs) and redeploy it.
+
 
 ## 18. API documentation
 
