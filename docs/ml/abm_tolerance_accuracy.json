@@ -1,0 +1,44 @@
+{
+ "tolerances_pp": [
+  3.0,
+  5.0
+ ],
+ "seeds": 20,
+ "agents": 2000,
+ "years": {
+  "2024": {
+   "zones": 173,
+   "within_3pp": {
+    "abm": 0.6358381502890174,
+    "uniform_drift": 0.5664739884393064,
+    "persistence": 0.7630057803468208
+   },
+   "within_5pp": {
+    "abm": 0.815028901734104,
+    "uniform_drift": 0.7687861271676301,
+    "persistence": 0.8901734104046243
+   },
+   "above_median_agreement": {
+    "abm": 0.6589595375722543,
+    "persistence": 0.757396449704142
+   }
+  },
+  "2025": {
+   "zones": 173,
+   "within_3pp": {
+    "abm": 0.2658959537572254,
+    "uniform_drift": 0.2658959537572254,
+    "persistence": 0.3699421965317919
+   },
+   "within_5pp": {
+    "abm": 0.5086705202312138,
+    "uniform_drift": 0.5086705202312138,
+    "persistence": 0.6647398843930635
+   },
+   "above_median_agreement": {
+    "abm": 0.630057803468208,
+    "persistence": 0.6804733727810651
+   }
+  }
+ }
+}

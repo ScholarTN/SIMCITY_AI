@@ -1,0 +1,28 @@
+SimCity AI - rent-pressure classifier training
+python 3.13.18 | scikit-learn | seed 42
+panel: 957 zone-years, 161 zones, 21 features
+train [2019, 2020, 2021, 2022]: 505 rows | validation [2023]: 140 rows | test [2024, 2025]: 312 rows
+target base rate (share above median): train 0.493  val 0.493  test 0.516
+------------------------------------------------------------------------------
+[logistic_regression ] {"logisticregression__C": 0.1}           val acc 0.614  auc 0.704  logloss 0.657
+[logistic_regression ] {"logisticregression__C": 1.0}           val acc 0.614  auc 0.722  logloss 0.700
+[random_forest       ] {"max_depth": 4}                         val acc 0.450  auc 0.471  logloss 0.716
+[random_forest       ] {"max_depth": 8}                         val acc 0.486  auc 0.560  logloss 0.710
+[gradient_boosting   ] {"learning_rate": 0.03, "max_depth": 3}  val acc 0.600  auc 0.686  logloss 0.795
+[gradient_boosting   ] {"learning_rate": 0.1, "max_depth": 3}   val acc 0.571  auc 0.687  logloss 1.083
+------------------------------------------------------------------------------
+  boosting iter   1  train logloss 0.6721 acc 0.677 | val logloss 0.6975 acc 0.436
+  boosting iter  50  train logloss 0.3442 acc 0.919 | val logloss 0.8145 acc 0.593
+  boosting iter 100  train logloss 0.2251 acc 0.960 | val logloss 0.8355 acc 0.593
+  boosting iter 150  train logloss 0.1623 acc 0.982 | val logloss 0.8938 acc 0.571
+  boosting iter 200  train logloss 0.1191 acc 0.988 | val logloss 0.9731 acc 0.571
+  boosting iter 250  train logloss 0.0909 acc 0.996 | val logloss 1.0404 acc 0.579
+  boosting iter 300  train logloss 0.0708 acc 0.996 | val logloss 1.0832 acc 0.571
+------------------------------------------------------------------------------
+selected on validation AUC: logistic_regression {'logisticregression__C': 1.0}
+TEST logistic_regression  acc 0.571  precision 0.593  recall 0.534  f1 0.562  auc 0.628
+TEST random_forest        acc 0.567  precision 0.553  recall 0.839  f1 0.667  auc 0.699
+TEST gradient_boosting    acc 0.651  precision 0.637  recall 0.752  f1 0.689  auc 0.702
+TEST persistence baseline acc 0.702
+TEST majority class       acc 0.516
+done in 5.6s -> docs/ml/rent_pressure_results.json
