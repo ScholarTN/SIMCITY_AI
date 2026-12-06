@@ -1,0 +1,128 @@
+"""Metric catalogue: definition, calculation method, unit, limitations and data type
+for every indicator the platform exposes. ``type`` distinguishes measured
+observations from simulated estimates."""
+from __future__ import annotations
+
+SIM = "simulated estimate"
+OBS = "observed (input data)"
+
+METRICS: dict[str, dict] = {
+    # ---------------- housing
+    "avg_rent": dict(category="housing", label="Average rent", unit="USD / month", type=SIM,
+                     definition="Average market rent across residential zones, weighted by housing units.",
+                     method="Zone rents start at ACS 2019–2023 median gross rent (B25064) and are updated annually by "
+                            "landlord agents: growth = rent drift + elasticity × (demand ratio − 1) + access capitalisation.",
+                     limitations="Zone medians hide within-zone variation; rent-stabilisation rules are approximated by a pass-through rate."),
+    "median_rent": dict(category="housing", label="Median rent paid", unit="USD / month", type=SIM,
+                        definition="Median monthly housing cost paid by renter household agents.",
+                        method="Median over renter agents of their current housing cost.",
+                        limitations="Agents represent ~3,300 real households each at 1,000 agents; tails are coarse."),
+    "avg_home_value": dict(category="housing", label="Estimated home value", unit="USD per unit", type=SIM,
+                           definition="Capitalised value of a dwelling unit.",
+                           method="rent × 12 × (1 − 35% operating costs) / capitalisation rate (default 5%).",
+                           limitations="Income-capitalisation proxy, not a sales-price model; owner-occupied markets differ."),
+    "housing_units": dict(category="housing", label="Housing units", unit="units", type=SIM,
+                          definition="Total dwelling units in residential zones.",
+                          method="ACS occupied units / (1 − target vacancy) at start, plus completions by developer agents.",
+                          limitations="Demolitions and conversions other than interventions are not modelled."),
+    "vacant_units": dict(category="housing", label="Housing availability", unit="units", type=SIM,
+                         definition="Units not occupied by any household agent.",
+                         method="units − occupied (scaled by agent weight).", limitations="Includes frictional vacancy."),
+    "vacancy_rate": dict(category="housing", label="Vacancy rate", unit="share (0–1)", type=SIM,
+                         definition="Vacant units / total units in residential zones.",
+                         method="1 − occupied / units.", limitations="Initialised at an assumed 3.5% available-vacancy rate."),
+    "share_cost_burdened": dict(category="housing", label="Cost-burdened households", unit="share (0–1)", type=SIM,
+                                definition="Share of households spending more than 30% of income on housing.",
+                                method="Agent housing cost × 12 / income > 0.30.",
+                                limitations="Incomes are drawn from zone medians with a log-normal spread (σ = 0.8)."),
+    "affordability_index": dict(category="housing", label="Housing affordability", unit="share (0–1)", type=SIM,
+                                definition="Share of households NOT cost-burdened (higher = more affordable).",
+                                method="1 − share_cost_burdened.", limitations="See cost-burdened households."),
+    "affordable_units": dict(category="housing", label="Affordable housing units", unit="units", type=SIM,
+                             definition="Income-restricted units delivered during the scenario.",
+                             method="Inclusionary share of new construction + affordable-housing interventions.",
+                             limitations="Existing NYCHA / regulated stock is not separately represented."),
+    # ---------------- population
+    "population": dict(category="population", label="Total simulated population", unit="persons", type=SIM,
+                       definition="Sum of household sizes × agent weight.",
+                       method="Initialised from ACS B01003 by zone; changes through migration and displacement.",
+                       limitations="Births/deaths are folded into the net growth rate parameter."),
+    "population_density_km2": dict(category="population", label="Population density", unit="persons / km²", type=SIM,
+                                   definition="Population divided by land area of residential zones.",
+                                   method="Area computed in EPSG:32618 (metres).", limitations="Includes parks inside residential zones."),
+    "income_distribution": dict(category="population", label="Income distribution", unit="share by bracket", type=SIM,
+                                definition="Share of households in five income brackets.",
+                                method="Counts of household agents by income bracket.", limitations="Nominal dollars."),
+    "relocation_rate": dict(category="population", label="Relocation rate", unit="share per year", type=SIM,
+                            definition="Household moves within NYC / households.",
+                            method="Moves recorded by household agents each year.", limitations="Within-zone moves are not represented."),
+    # ---------------- transport
+    "traffic_demand_vkm": dict(category="transport", label="Estimated traffic demand", unit="vehicle-km / day", type=SIM,
+                               definition="Daily car-commute vehicle kilometres (round trip).",
+                               method="Workers choosing car × network distance × 2 × agent weight.",
+                               limitations="Commute trips only; freight, taxis and through-traffic are excluded."),
+    "congestion_index": dict(category="transport", label="Congestion index", unit="volume / capacity", type=SIM,
+                             definition="Volume-weighted mean ratio of assigned car trips to a road-capacity proxy.",
+                             method="Car trips routed on the zone graph (shortest paths); capacity proxy ∝ √area × (1 − 0.7 open space), "
+                                    "scaled so the start-year citywide value is 0.85 before equilibration.",
+                             limitations="Relative index for comparing scenarios — not an observed level of service."),
+    "avg_commute_km": dict(category="transport", label="Average commute distance", unit="km", type=SIM,
+                           definition="Mean one-way network distance home→work of employed workers.",
+                           method="Shortest path on the zone adjacency graph × 1.25 detour factor.", limitations="Zone-centroid based."),
+    "avg_commute_min": dict(category="transport", label="Estimated commute time", unit="minutes", type=SIM,
+                            definition="Mean one-way commute time for the chosen mode.",
+                            method="Car: BPR congested speeds; transit: walk access + wait + in-vehicle (rail 25 km/h, bus 12 km/h).",
+                            limitations="No schedule-based routing; GTFS used for station locations and frequency only."),
+    "transit_access_share": dict(category="transport", label="Transit accessibility", unit="share (0–1)", type=SIM,
+                                 definition="Share of households whose zone population lives within 800 m of a subway station.",
+                                 method="Initial value from tract centroids vs GTFS stations; new stations add their 800 m buffer.",
+                                 limitations="Bus and commuter-rail access not included."),
+    "mode_share_transit": dict(category="transport", label="Transit mode share", unit="share (0–1)", type=SIM,
+                               definition="Share of employed workers commuting by transit.",
+                               method="Generalised-cost mode choice per worker.", limitations="Cycling not modelled."),
+    # ---------------- economy
+    "business_count": dict(category="economy", label="Business count", unit="business agents", type=SIM,
+                           definition="Active business agents (each represents a group of establishments).",
+                           method="Initialised from PLUTO commercial / industrial floor area.",
+                           limitations="Count is in agent units, not establishments."),
+    "business_openings": dict(category="economy", label="Business openings", unit="per year", type=SIM,
+                              definition="New business agents opened this year.",
+                              method="Entry where free commercial space, job capacity and demand growth allow.", limitations="Stylised entry rule."),
+    "business_closures": dict(category="economy", label="Business closures", unit="per year", type=SIM,
+                              definition="Business agents closed this year.",
+                              method="Closure after two consecutive years with margin < −3% or loss of industrial space.",
+                              limitations="Profit margins are synthetic."),
+    "employment": dict(category="economy", label="Employment", unit="jobs (resident workers)", type=SIM,
+                       definition="Employed resident workers.", method="Worker agents with an employer × agent weight.",
+                       limitations="In-commuters from outside NYC excluded."),
+    "economic_activity": dict(category="economy", label="Local economic activity", unit="USD / year (nominal)", type=SIM,
+                              definition="Sum of business revenues.",
+                              method="Revenue ∝ base revenue × growth × demand ratio^0.8 × staffing.",
+                              limitations="Calibrated to ~$120k revenue per job; not comparable to official GDP."),
+    # ---------------- social
+    "share_severely_burdened": dict(category="social", label="Severe housing burden", unit="share (0–1)", type=SIM,
+                                    definition="Share of households paying > 50% of income for housing.",
+                                    method="Agent housing cost × 12 / income > 0.50.", limitations="See cost burden."),
+    "displacement_rate": dict(category="social", label="Displacement rate", unit="share per year", type=SIM,
+                              definition="Households forced to move because housing became unaffordable / households.",
+                              method="Moves triggered when burden exceeds the household's tolerance; includes moves out of NYC.",
+                              limitations="Affordability-driven moves only; evictions, harassment and other causes are not modelled."),
+    "gentrification_risk_mean": dict(category="social", label="Gentrification risk (mean)", unit="index 0–1", type=SIM,
+                                     definition="Mean of the zone-level estimated gentrification & displacement risk indicator.",
+                                     method="Weighted components (see /api/analytics/gentrification).",
+                                     limitations="Estimated risk indicator, not an observed outcome."),
+    "high_risk_zones": dict(category="social", label="High-risk zones", unit="zones", type=SIM,
+                            definition="Zones with risk indicator ≥ 0.5.", method="Count.", limitations="Threshold is a convention."),
+}
+
+OBSERVED_INPUTS: dict[str, dict] = {
+    "acs_population": dict(label="Population (ACS 2019–2023)", unit="persons", type=OBS, source="U.S. Census Bureau B01003"),
+    "acs_median_income": dict(label="Median household income (ACS 2019–2023)", unit="USD (2023)", type=OBS, source="B19013"),
+    "acs_median_rent": dict(label="Median gross rent (ACS 2019–2023)", unit="USD / month", type=OBS, source="B25064"),
+    "zori": dict(label="Zillow Observed Rent Index", unit="USD / month", type=OBS, source="Zillow Research ZORI"),
+    "traffic_counts": dict(label="DOT counted traffic volume", unit="vehicles / 15 min", type=OBS, source="NYC DOT ATR"),
+}
+
+
+def catalogue() -> dict:
+    return {"metrics": METRICS, "observed_inputs": OBSERVED_INPUTS}

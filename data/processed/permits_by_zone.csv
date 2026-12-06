@@ -1,0 +1,2772 @@
+nta2020,year,work_type,permits
+BK0101,2021.0,Earth Work,5
+BK0101,2021.0,Foundation,3
+BK0101,2022.0,Earth Work,13
+BK0101,2022.0,Foundation,40
+BK0101,2023.0,Earth Work,10
+BK0101,2023.0,Foundation,27
+BK0101,2023.0,Full Demolition,2
+BK0101,2024.0,Earth Work,3
+BK0101,2024.0,Foundation,23
+BK0101,2024.0,Full Demolition,7
+BK0101,2025.0,Earth Work,4
+BK0101,2025.0,Foundation,19
+BK0101,2025.0,Full Demolition,9
+BK0101,2026.0,Earth Work,4
+BK0101,2026.0,Foundation,26
+BK0101,2026.0,Full Demolition,9
+BK0102,2021.0,Earth Work,1
+BK0102,2021.0,Foundation,2
+BK0102,2022.0,Earth Work,13
+BK0102,2022.0,Foundation,36
+BK0102,2023.0,Earth Work,7
+BK0102,2023.0,Foundation,39
+BK0102,2023.0,Full Demolition,1
+BK0102,2024.0,Earth Work,9
+BK0102,2024.0,Foundation,27
+BK0102,2024.0,Full Demolition,2
+BK0102,2025.0,Earth Work,4
+BK0102,2025.0,Foundation,27
+BK0102,2025.0,Full Demolition,5
+BK0102,2026.0,Earth Work,4
+BK0102,2026.0,Foundation,32
+BK0102,2026.0,Full Demolition,12
+BK0103,2021.0,Earth Work,3
+BK0103,2021.0,Foundation,8
+BK0103,2022.0,Earth Work,8
+BK0103,2022.0,Foundation,12
+BK0103,2023.0,Earth Work,5
+BK0103,2023.0,Foundation,4
+BK0103,2023.0,Full Demolition,1
+BK0103,2024.0,Earth Work,1
+BK0103,2024.0,Foundation,10
+BK0103,2024.0,Full Demolition,2
+BK0103,2025.0,Earth Work,4
+BK0103,2025.0,Foundation,13
+BK0103,2025.0,Full Demolition,2
+BK0103,2026.0,Earth Work,3
+BK0103,2026.0,Foundation,11
+BK0104,2021.0,Earth Work,2
+BK0104,2021.0,Foundation,6
+BK0104,2022.0,Earth Work,10
+BK0104,2022.0,Foundation,26
+BK0104,2023.0,Earth Work,13
+BK0104,2023.0,Foundation,36
+BK0104,2023.0,Full Demolition,8
+BK0104,2024.0,Earth Work,7
+BK0104,2024.0,Foundation,38
+BK0104,2024.0,Full Demolition,24
+BK0104,2025.0,Earth Work,7
+BK0104,2025.0,Foundation,29
+BK0104,2025.0,Full Demolition,9
+BK0104,2026.0,Earth Work,5
+BK0104,2026.0,Foundation,34
+BK0104,2026.0,Full Demolition,28
+BK0201,2021.0,Foundation,3
+BK0201,2022.0,Earth Work,3
+BK0201,2022.0,Foundation,9
+BK0201,2023.0,Earth Work,2
+BK0201,2023.0,Foundation,6
+BK0201,2024.0,Earth Work,2
+BK0201,2024.0,Foundation,16
+BK0201,2025.0,Foundation,12
+BK0201,2026.0,Earth Work,1
+BK0201,2026.0,Foundation,12
+BK0201,2026.0,Full Demolition,2
+BK0202,2021.0,Earth Work,4
+BK0202,2021.0,Foundation,3
+BK0202,2022.0,Earth Work,4
+BK0202,2022.0,Foundation,16
+BK0202,2023.0,Earth Work,7
+BK0202,2023.0,Foundation,11
+BK0202,2023.0,Full Demolition,4
+BK0202,2024.0,Earth Work,1
+BK0202,2024.0,Foundation,13
+BK0202,2024.0,Full Demolition,7
+BK0202,2025.0,Earth Work,4
+BK0202,2025.0,Foundation,27
+BK0202,2025.0,Full Demolition,2
+BK0202,2026.0,Earth Work,1
+BK0202,2026.0,Foundation,18
+BK0202,2026.0,Full Demolition,2
+BK0203,2021.0,Earth Work,1
+BK0203,2021.0,Foundation,3
+BK0203,2022.0,Earth Work,6
+BK0203,2022.0,Foundation,12
+BK0203,2023.0,Earth Work,2
+BK0203,2023.0,Foundation,17
+BK0203,2023.0,Full Demolition,1
+BK0203,2024.0,Earth Work,2
+BK0203,2024.0,Foundation,13
+BK0203,2024.0,Full Demolition,2
+BK0203,2025.0,Earth Work,2
+BK0203,2025.0,Foundation,18
+BK0203,2026.0,Earth Work,1
+BK0203,2026.0,Foundation,9
+BK0203,2026.0,Full Demolition,8
+BK0204,2021.0,Earth Work,3
+BK0204,2021.0,Foundation,6
+BK0204,2022.0,Earth Work,5
+BK0204,2022.0,Foundation,13
+BK0204,2023.0,Earth Work,2
+BK0204,2023.0,Foundation,12
+BK0204,2023.0,Full Demolition,1
+BK0204,2024.0,Foundation,15
+BK0204,2024.0,Full Demolition,4
+BK0204,2025.0,Earth Work,3
+BK0204,2025.0,Foundation,12
+BK0204,2025.0,Full Demolition,2
+BK0204,2026.0,Earth Work,1
+BK0204,2026.0,Foundation,13
+BK0261,2023.0,Foundation,1
+BK0261,2024.0,Earth Work,1
+BK0261,2024.0,Foundation,2
+BK0261,2025.0,Foundation,1
+BK0301,2021.0,Earth Work,2
+BK0301,2021.0,Foundation,7
+BK0301,2022.0,Earth Work,9
+BK0301,2022.0,Foundation,38
+BK0301,2023.0,Earth Work,11
+BK0301,2023.0,Foundation,38
+BK0301,2023.0,Full Demolition,5
+BK0301,2024.0,Earth Work,9
+BK0301,2024.0,Foundation,33
+BK0301,2024.0,Full Demolition,24
+BK0301,2025.0,Earth Work,12
+BK0301,2025.0,Foundation,38
+BK0301,2025.0,Full Demolition,9
+BK0301,2026.0,Earth Work,12
+BK0301,2026.0,Foundation,48
+BK0301,2026.0,Full Demolition,18
+BK0302,2021.0,Earth Work,2
+BK0302,2021.0,Foundation,7
+BK0302,2022.0,Earth Work,3
+BK0302,2022.0,Foundation,26
+BK0302,2023.0,Earth Work,5
+BK0302,2023.0,Foundation,13
+BK0302,2023.0,Full Demolition,4
+BK0302,2024.0,Earth Work,12
+BK0302,2024.0,Foundation,23
+BK0302,2024.0,Full Demolition,4
+BK0302,2025.0,Earth Work,3
+BK0302,2025.0,Foundation,17
+BK0302,2025.0,Full Demolition,2
+BK0302,2026.0,Earth Work,9
+BK0302,2026.0,Foundation,18
+BK0302,2026.0,Full Demolition,14
+BK0401,2021.0,Foundation,3
+BK0401,2022.0,Earth Work,4
+BK0401,2022.0,Foundation,18
+BK0401,2023.0,Foundation,17
+BK0401,2023.0,Full Demolition,5
+BK0401,2024.0,Earth Work,6
+BK0401,2024.0,Foundation,18
+BK0401,2024.0,Full Demolition,3
+BK0401,2025.0,Earth Work,2
+BK0401,2025.0,Foundation,17
+BK0401,2025.0,Full Demolition,3
+BK0401,2026.0,Earth Work,3
+BK0401,2026.0,Foundation,17
+BK0401,2026.0,Full Demolition,5
+BK0402,2021.0,Earth Work,6
+BK0402,2021.0,Foundation,7
+BK0402,2022.0,Earth Work,4
+BK0402,2022.0,Foundation,15
+BK0402,2023.0,Earth Work,8
+BK0402,2023.0,Foundation,16
+BK0402,2023.0,Full Demolition,5
+BK0402,2024.0,Earth Work,13
+BK0402,2024.0,Foundation,24
+BK0402,2024.0,Full Demolition,2
+BK0402,2025.0,Earth Work,3
+BK0402,2025.0,Foundation,31
+BK0402,2025.0,Full Demolition,5
+BK0402,2026.0,Earth Work,2
+BK0402,2026.0,Foundation,11
+BK0402,2026.0,Full Demolition,1
+BK0501,2021.0,Foundation,1
+BK0501,2022.0,Earth Work,4
+BK0501,2022.0,Foundation,7
+BK0501,2023.0,Earth Work,2
+BK0501,2023.0,Foundation,4
+BK0501,2023.0,Full Demolition,2
+BK0501,2024.0,Earth Work,7
+BK0501,2024.0,Foundation,4
+BK0501,2024.0,Full Demolition,6
+BK0501,2025.0,Earth Work,2
+BK0501,2025.0,Foundation,2
+BK0501,2025.0,Full Demolition,3
+BK0501,2026.0,Earth Work,2
+BK0501,2026.0,Foundation,3
+BK0501,2026.0,Full Demolition,5
+BK0502,2021.0,Earth Work,1
+BK0502,2022.0,Earth Work,6
+BK0502,2022.0,Foundation,14
+BK0502,2023.0,Earth Work,3
+BK0502,2023.0,Foundation,4
+BK0502,2023.0,Full Demolition,2
+BK0502,2024.0,Earth Work,4
+BK0502,2024.0,Foundation,17
+BK0502,2024.0,Full Demolition,9
+BK0502,2025.0,Earth Work,9
+BK0502,2025.0,Foundation,9
+BK0502,2025.0,Full Demolition,14
+BK0502,2026.0,Earth Work,4
+BK0502,2026.0,Foundation,8
+BK0502,2026.0,Full Demolition,4
+BK0503,2021.0,Earth Work,1
+BK0503,2022.0,Earth Work,3
+BK0503,2022.0,Foundation,3
+BK0503,2023.0,Earth Work,6
+BK0503,2023.0,Foundation,11
+BK0503,2024.0,Earth Work,2
+BK0503,2024.0,Foundation,3
+BK0503,2024.0,Full Demolition,1
+BK0503,2025.0,Earth Work,8
+BK0503,2025.0,Foundation,4
+BK0503,2025.0,Full Demolition,3
+BK0503,2026.0,Earth Work,2
+BK0503,2026.0,Foundation,5
+BK0503,2026.0,Full Demolition,9
+BK0504,2022.0,Earth Work,2
+BK0504,2022.0,Foundation,1
+BK0504,2023.0,Foundation,1
+BK0504,2024.0,Foundation,6
+BK0504,2024.0,Full Demolition,1
+BK0504,2025.0,Earth Work,4
+BK0504,2025.0,Foundation,6
+BK0504,2025.0,Full Demolition,3
+BK0504,2026.0,Earth Work,5
+BK0504,2026.0,Foundation,3
+BK0505,2021.0,Earth Work,1
+BK0505,2021.0,Foundation,1
+BK0505,2022.0,Earth Work,6
+BK0505,2022.0,Foundation,4
+BK0505,2023.0,Earth Work,4
+BK0505,2023.0,Foundation,1
+BK0505,2024.0,Earth Work,2
+BK0505,2024.0,Foundation,3
+BK0505,2024.0,Full Demolition,4
+BK0505,2025.0,Earth Work,6
+BK0505,2025.0,Foundation,9
+BK0505,2025.0,Full Demolition,5
+BK0505,2026.0,Earth Work,5
+BK0505,2026.0,Foundation,9
+BK0505,2026.0,Full Demolition,1
+BK0571,2022.0,Earth Work,1
+BK0571,2024.0,Earth Work,1
+BK0601,2021.0,Earth Work,7
+BK0601,2021.0,Foundation,9
+BK0601,2022.0,Earth Work,18
+BK0601,2022.0,Foundation,80
+BK0601,2023.0,Earth Work,35
+BK0601,2023.0,Foundation,57
+BK0601,2023.0,Full Demolition,6
+BK0601,2024.0,Earth Work,13
+BK0601,2024.0,Foundation,56
+BK0601,2024.0,Full Demolition,12
+BK0601,2025.0,Earth Work,10
+BK0601,2025.0,Foundation,58
+BK0601,2025.0,Full Demolition,15
+BK0601,2026.0,Earth Work,16
+BK0601,2026.0,Foundation,57
+BK0601,2026.0,Full Demolition,19
+BK0602,2021.0,Earth Work,1
+BK0602,2021.0,Foundation,10
+BK0602,2022.0,Earth Work,6
+BK0602,2022.0,Foundation,27
+BK0602,2023.0,Earth Work,7
+BK0602,2023.0,Foundation,35
+BK0602,2023.0,Full Demolition,1
+BK0602,2024.0,Earth Work,4
+BK0602,2024.0,Foundation,38
+BK0602,2024.0,Full Demolition,2
+BK0602,2025.0,Earth Work,5
+BK0602,2025.0,Foundation,23
+BK0602,2025.0,Full Demolition,6
+BK0602,2026.0,Earth Work,3
+BK0602,2026.0,Foundation,33
+BK0602,2026.0,Full Demolition,9
+BK0701,2021.0,Foundation,4
+BK0701,2022.0,Earth Work,2
+BK0701,2022.0,Foundation,13
+BK0701,2023.0,Earth Work,1
+BK0701,2023.0,Foundation,13
+BK0701,2024.0,Earth Work,3
+BK0701,2024.0,Foundation,8
+BK0701,2025.0,Earth Work,1
+BK0701,2025.0,Foundation,7
+BK0701,2025.0,Full Demolition,6
+BK0701,2026.0,Earth Work,4
+BK0701,2026.0,Foundation,11
+BK0701,2026.0,Full Demolition,1
+BK0702,2021.0,Earth Work,1
+BK0702,2021.0,Foundation,5
+BK0702,2022.0,Earth Work,4
+BK0702,2022.0,Foundation,9
+BK0702,2023.0,Earth Work,2
+BK0702,2023.0,Foundation,14
+BK0702,2023.0,Full Demolition,1
+BK0702,2024.0,Earth Work,4
+BK0702,2024.0,Foundation,18
+BK0702,2024.0,Full Demolition,14
+BK0702,2025.0,Earth Work,10
+BK0702,2025.0,Foundation,32
+BK0702,2025.0,Full Demolition,11
+BK0702,2026.0,Earth Work,5
+BK0702,2026.0,Foundation,16
+BK0702,2026.0,Full Demolition,2
+BK0703,2021.0,Earth Work,1
+BK0703,2022.0,Earth Work,2
+BK0703,2022.0,Foundation,6
+BK0703,2023.0,Earth Work,1
+BK0703,2023.0,Foundation,13
+BK0703,2024.0,Earth Work,12
+BK0703,2024.0,Foundation,10
+BK0703,2024.0,Full Demolition,1
+BK0703,2025.0,Earth Work,1
+BK0703,2025.0,Foundation,9
+BK0703,2026.0,Earth Work,1
+BK0703,2026.0,Foundation,12
+BK0703,2026.0,Full Demolition,1
+BK0801,2021.0,Foundation,1
+BK0801,2022.0,Earth Work,4
+BK0801,2022.0,Foundation,14
+BK0801,2023.0,Earth Work,1
+BK0801,2023.0,Foundation,8
+BK0801,2023.0,Full Demolition,2
+BK0801,2024.0,Earth Work,1
+BK0801,2024.0,Foundation,10
+BK0801,2024.0,Full Demolition,6
+BK0801,2025.0,Foundation,9
+BK0801,2025.0,Full Demolition,1
+BK0801,2026.0,Earth Work,1
+BK0801,2026.0,Foundation,14
+BK0801,2026.0,Full Demolition,4
+BK0802,2021.0,Earth Work,4
+BK0802,2021.0,Foundation,5
+BK0802,2022.0,Earth Work,5
+BK0802,2022.0,Foundation,16
+BK0802,2023.0,Earth Work,4
+BK0802,2023.0,Foundation,14
+BK0802,2023.0,Full Demolition,1
+BK0802,2024.0,Earth Work,7
+BK0802,2024.0,Foundation,17
+BK0802,2024.0,Full Demolition,1
+BK0802,2025.0,Earth Work,7
+BK0802,2025.0,Foundation,15
+BK0802,2025.0,Full Demolition,6
+BK0802,2026.0,Earth Work,4
+BK0802,2026.0,Foundation,23
+BK0802,2026.0,Full Demolition,11
+BK0891,2025.0,Full Demolition,1
+BK0901,2021.0,Earth Work,1
+BK0901,2021.0,Foundation,2
+BK0901,2022.0,Earth Work,4
+BK0901,2022.0,Foundation,13
+BK0901,2023.0,Earth Work,3
+BK0901,2023.0,Foundation,5
+BK0901,2023.0,Full Demolition,5
+BK0901,2024.0,Foundation,7
+BK0901,2024.0,Full Demolition,3
+BK0901,2025.0,Earth Work,1
+BK0901,2025.0,Foundation,3
+BK0901,2025.0,Full Demolition,2
+BK0901,2026.0,Earth Work,5
+BK0901,2026.0,Foundation,12
+BK0901,2026.0,Full Demolition,3
+BK0902,2021.0,Foundation,7
+BK0902,2022.0,Earth Work,6
+BK0902,2022.0,Foundation,11
+BK0902,2023.0,Earth Work,2
+BK0902,2023.0,Foundation,19
+BK0902,2023.0,Full Demolition,1
+BK0902,2024.0,Foundation,10
+BK0902,2024.0,Full Demolition,4
+BK0902,2025.0,Earth Work,8
+BK0902,2025.0,Foundation,15
+BK0902,2025.0,Full Demolition,6
+BK0902,2026.0,Earth Work,6
+BK0902,2026.0,Foundation,19
+BK0902,2026.0,Full Demolition,12
+BK1001,2021.0,Earth Work,2
+BK1001,2021.0,Foundation,3
+BK1001,2022.0,Earth Work,2
+BK1001,2022.0,Foundation,14
+BK1001,2023.0,Earth Work,4
+BK1001,2023.0,Foundation,8
+BK1001,2023.0,Full Demolition,1
+BK1001,2024.0,Foundation,8
+BK1001,2024.0,Full Demolition,5
+BK1001,2025.0,Earth Work,2
+BK1001,2025.0,Foundation,18
+BK1001,2025.0,Full Demolition,15
+BK1001,2026.0,Earth Work,7
+BK1001,2026.0,Foundation,15
+BK1001,2026.0,Full Demolition,9
+BK1002,2021.0,Earth Work,5
+BK1002,2021.0,Foundation,2
+BK1002,2022.0,Earth Work,3
+BK1002,2022.0,Foundation,4
+BK1002,2023.0,Earth Work,2
+BK1002,2023.0,Foundation,8
+BK1002,2024.0,Earth Work,2
+BK1002,2024.0,Foundation,6
+BK1002,2024.0,Full Demolition,2
+BK1002,2025.0,Earth Work,4
+BK1002,2025.0,Foundation,6
+BK1002,2025.0,Full Demolition,3
+BK1002,2026.0,Earth Work,1
+BK1002,2026.0,Foundation,5
+BK1002,2026.0,Full Demolition,5
+BK1101,2021.0,Earth Work,2
+BK1101,2021.0,Foundation,1
+BK1101,2022.0,Earth Work,8
+BK1101,2022.0,Foundation,6
+BK1101,2023.0,Earth Work,1
+BK1101,2023.0,Foundation,7
+BK1101,2024.0,Earth Work,1
+BK1101,2024.0,Foundation,11
+BK1101,2024.0,Full Demolition,1
+BK1101,2025.0,Earth Work,3
+BK1101,2025.0,Foundation,6
+BK1101,2025.0,Full Demolition,4
+BK1101,2026.0,Earth Work,6
+BK1101,2026.0,Foundation,11
+BK1101,2026.0,Full Demolition,11
+BK1102,2021.0,Foundation,2
+BK1102,2022.0,Earth Work,2
+BK1102,2022.0,Foundation,2
+BK1102,2023.0,Earth Work,1
+BK1102,2023.0,Foundation,8
+BK1102,2023.0,Full Demolition,6
+BK1102,2024.0,Earth Work,1
+BK1102,2024.0,Foundation,15
+BK1102,2024.0,Full Demolition,2
+BK1102,2025.0,Earth Work,1
+BK1102,2025.0,Foundation,19
+BK1102,2025.0,Full Demolition,5
+BK1102,2026.0,Foundation,4
+BK1102,2026.0,Full Demolition,6
+BK1103,2021.0,Foundation,2
+BK1103,2022.0,Foundation,4
+BK1103,2023.0,Earth Work,2
+BK1103,2023.0,Foundation,4
+BK1103,2024.0,Earth Work,1
+BK1103,2024.0,Foundation,2
+BK1103,2024.0,Full Demolition,9
+BK1103,2025.0,Earth Work,4
+BK1103,2025.0,Foundation,10
+BK1103,2025.0,Full Demolition,1
+BK1103,2026.0,Earth Work,3
+BK1103,2026.0,Foundation,7
+BK1103,2026.0,Full Demolition,5
+BK1201,2021.0,Earth Work,1
+BK1201,2021.0,Foundation,3
+BK1201,2022.0,Earth Work,4
+BK1201,2022.0,Foundation,10
+BK1201,2023.0,Earth Work,2
+BK1201,2023.0,Foundation,12
+BK1201,2023.0,Full Demolition,1
+BK1201,2024.0,Earth Work,2
+BK1201,2024.0,Foundation,9
+BK1201,2024.0,Full Demolition,5
+BK1201,2025.0,Earth Work,1
+BK1201,2025.0,Foundation,10
+BK1201,2025.0,Full Demolition,12
+BK1201,2026.0,Earth Work,1
+BK1201,2026.0,Foundation,6
+BK1201,2026.0,Full Demolition,3
+BK1202,2021.0,Earth Work,2
+BK1202,2021.0,Foundation,4
+BK1202,2022.0,Earth Work,11
+BK1202,2022.0,Foundation,28
+BK1202,2023.0,Earth Work,7
+BK1202,2023.0,Foundation,39
+BK1202,2023.0,Full Demolition,1
+BK1202,2024.0,Earth Work,4
+BK1202,2024.0,Foundation,40
+BK1202,2024.0,Full Demolition,28
+BK1202,2025.0,Earth Work,5
+BK1202,2025.0,Foundation,51
+BK1202,2025.0,Full Demolition,30
+BK1202,2026.0,Earth Work,4
+BK1202,2026.0,Foundation,44
+BK1202,2026.0,Full Demolition,28
+BK1203,2021.0,Earth Work,2
+BK1203,2021.0,Foundation,2
+BK1203,2022.0,Foundation,1
+BK1203,2023.0,Earth Work,1
+BK1203,2023.0,Foundation,4
+BK1203,2023.0,Full Demolition,1
+BK1203,2024.0,Foundation,7
+BK1203,2024.0,Full Demolition,9
+BK1203,2025.0,Earth Work,3
+BK1203,2025.0,Foundation,12
+BK1203,2025.0,Full Demolition,10
+BK1203,2026.0,Foundation,3
+BK1203,2026.0,Full Demolition,5
+BK1204,2021.0,Earth Work,3
+BK1204,2021.0,Foundation,7
+BK1204,2022.0,Earth Work,2
+BK1204,2022.0,Foundation,14
+BK1204,2023.0,Earth Work,8
+BK1204,2023.0,Foundation,29
+BK1204,2023.0,Full Demolition,4
+BK1204,2024.0,Earth Work,5
+BK1204,2024.0,Foundation,21
+BK1204,2024.0,Full Demolition,12
+BK1204,2025.0,Earth Work,3
+BK1204,2025.0,Foundation,24
+BK1204,2025.0,Full Demolition,9
+BK1204,2026.0,Earth Work,6
+BK1204,2026.0,Foundation,24
+BK1204,2026.0,Full Demolition,6
+BK1301,2022.0,Earth Work,2
+BK1301,2022.0,Foundation,1
+BK1301,2023.0,Earth Work,1
+BK1301,2024.0,Earth Work,3
+BK1301,2024.0,Foundation,7
+BK1301,2024.0,Full Demolition,11
+BK1301,2025.0,Earth Work,2
+BK1301,2025.0,Foundation,3
+BK1301,2025.0,Full Demolition,3
+BK1301,2026.0,Earth Work,1
+BK1301,2026.0,Foundation,6
+BK1302,2021.0,Earth Work,2
+BK1302,2021.0,Foundation,1
+BK1302,2022.0,Earth Work,1
+BK1302,2022.0,Foundation,5
+BK1302,2023.0,Earth Work,1
+BK1302,2023.0,Foundation,4
+BK1302,2023.0,Full Demolition,1
+BK1302,2024.0,Earth Work,1
+BK1302,2024.0,Foundation,6
+BK1302,2024.0,Full Demolition,2
+BK1302,2025.0,Earth Work,2
+BK1302,2025.0,Foundation,7
+BK1302,2025.0,Full Demolition,5
+BK1302,2026.0,Earth Work,3
+BK1302,2026.0,Foundation,4
+BK1302,2026.0,Full Demolition,3
+BK1303,2022.0,Foundation,3
+BK1303,2023.0,Earth Work,1
+BK1303,2023.0,Full Demolition,2
+BK1303,2024.0,Earth Work,1
+BK1303,2024.0,Foundation,5
+BK1303,2025.0,Foundation,5
+BK1303,2026.0,Foundation,7
+BK1303,2026.0,Full Demolition,3
+BK1401,2022.0,Earth Work,9
+BK1401,2022.0,Foundation,8
+BK1401,2023.0,Earth Work,1
+BK1401,2023.0,Foundation,6
+BK1401,2023.0,Full Demolition,6
+BK1401,2024.0,Earth Work,1
+BK1401,2024.0,Foundation,6
+BK1401,2024.0,Full Demolition,4
+BK1401,2025.0,Earth Work,2
+BK1401,2025.0,Foundation,5
+BK1401,2026.0,Earth Work,2
+BK1401,2026.0,Foundation,5
+BK1401,2026.0,Full Demolition,5
+BK1402,2021.0,Foundation,2
+BK1402,2022.0,Earth Work,2
+BK1402,2022.0,Foundation,8
+BK1402,2023.0,Foundation,7
+BK1402,2023.0,Full Demolition,2
+BK1402,2024.0,Earth Work,1
+BK1402,2024.0,Foundation,6
+BK1402,2024.0,Full Demolition,1
+BK1402,2025.0,Foundation,4
+BK1402,2025.0,Full Demolition,2
+BK1402,2026.0,Foundation,1
+BK1402,2026.0,Full Demolition,5
+BK1403,2021.0,Foundation,6
+BK1403,2022.0,Foundation,3
+BK1403,2023.0,Earth Work,1
+BK1403,2023.0,Foundation,7
+BK1403,2023.0,Full Demolition,2
+BK1403,2024.0,Earth Work,2
+BK1403,2024.0,Foundation,5
+BK1403,2024.0,Full Demolition,2
+BK1403,2025.0,Earth Work,1
+BK1403,2025.0,Foundation,10
+BK1403,2026.0,Earth Work,4
+BK1403,2026.0,Foundation,11
+BK1501,2021.0,Earth Work,2
+BK1501,2021.0,Foundation,10
+BK1501,2022.0,Earth Work,6
+BK1501,2022.0,Foundation,17
+BK1501,2023.0,Earth Work,5
+BK1501,2023.0,Foundation,22
+BK1501,2023.0,Full Demolition,10
+BK1501,2024.0,Earth Work,6
+BK1501,2024.0,Foundation,24
+BK1501,2024.0,Full Demolition,9
+BK1501,2025.0,Earth Work,6
+BK1501,2025.0,Foundation,45
+BK1501,2025.0,Full Demolition,13
+BK1501,2026.0,Earth Work,4
+BK1501,2026.0,Foundation,34
+BK1501,2026.0,Full Demolition,7
+BK1502,2021.0,Foundation,4
+BK1502,2022.0,Earth Work,3
+BK1502,2022.0,Foundation,9
+BK1502,2023.0,Earth Work,1
+BK1502,2023.0,Foundation,10
+BK1502,2023.0,Full Demolition,5
+BK1502,2024.0,Earth Work,2
+BK1502,2024.0,Foundation,11
+BK1502,2024.0,Full Demolition,2
+BK1502,2025.0,Earth Work,3
+BK1502,2025.0,Foundation,11
+BK1502,2025.0,Full Demolition,6
+BK1502,2026.0,Earth Work,3
+BK1502,2026.0,Foundation,7
+BK1502,2026.0,Full Demolition,2
+BK1503,2021.0,Earth Work,2
+BK1503,2021.0,Foundation,3
+BK1503,2022.0,Earth Work,3
+BK1503,2022.0,Foundation,14
+BK1503,2023.0,Earth Work,2
+BK1503,2023.0,Foundation,12
+BK1503,2023.0,Full Demolition,7
+BK1503,2024.0,Earth Work,6
+BK1503,2024.0,Foundation,19
+BK1503,2024.0,Full Demolition,12
+BK1503,2025.0,Earth Work,5
+BK1503,2025.0,Foundation,13
+BK1503,2025.0,Full Demolition,22
+BK1503,2026.0,Earth Work,2
+BK1503,2026.0,Foundation,13
+BK1503,2026.0,Full Demolition,8
+BK1601,2021.0,Foundation,3
+BK1601,2022.0,Earth Work,3
+BK1601,2022.0,Foundation,8
+BK1601,2023.0,Earth Work,1
+BK1601,2023.0,Foundation,4
+BK1601,2024.0,Earth Work,2
+BK1601,2024.0,Foundation,8
+BK1601,2024.0,Full Demolition,3
+BK1601,2025.0,Earth Work,2
+BK1601,2025.0,Foundation,6
+BK1601,2025.0,Full Demolition,2
+BK1601,2026.0,Earth Work,10
+BK1601,2026.0,Foundation,4
+BK1601,2026.0,Full Demolition,1
+BK1602,2021.0,Earth Work,2
+BK1602,2021.0,Foundation,2
+BK1602,2022.0,Earth Work,5
+BK1602,2022.0,Foundation,9
+BK1602,2023.0,Earth Work,8
+BK1602,2023.0,Foundation,10
+BK1602,2023.0,Full Demolition,2
+BK1602,2024.0,Earth Work,11
+BK1602,2024.0,Foundation,8
+BK1602,2024.0,Full Demolition,1
+BK1602,2025.0,Earth Work,17
+BK1602,2025.0,Foundation,9
+BK1602,2025.0,Full Demolition,10
+BK1602,2026.0,Earth Work,6
+BK1602,2026.0,Foundation,11
+BK1602,2026.0,Full Demolition,12
+BK1701,2021.0,Foundation,4
+BK1701,2022.0,Earth Work,12
+BK1701,2022.0,Foundation,20
+BK1701,2023.0,Earth Work,2
+BK1701,2023.0,Foundation,13
+BK1701,2023.0,Full Demolition,2
+BK1701,2024.0,Earth Work,4
+BK1701,2024.0,Foundation,10
+BK1701,2024.0,Full Demolition,3
+BK1701,2025.0,Earth Work,3
+BK1701,2025.0,Foundation,7
+BK1701,2025.0,Full Demolition,10
+BK1701,2026.0,Earth Work,1
+BK1701,2026.0,Foundation,8
+BK1701,2026.0,Full Demolition,4
+BK1702,2021.0,Foundation,7
+BK1702,2022.0,Earth Work,7
+BK1702,2022.0,Foundation,14
+BK1702,2023.0,Earth Work,2
+BK1702,2023.0,Foundation,2
+BK1702,2023.0,Full Demolition,1
+BK1702,2024.0,Earth Work,2
+BK1702,2024.0,Foundation,5
+BK1702,2024.0,Full Demolition,3
+BK1702,2025.0,Earth Work,3
+BK1702,2025.0,Foundation,5
+BK1702,2025.0,Full Demolition,6
+BK1702,2026.0,Earth Work,4
+BK1702,2026.0,Foundation,6
+BK1702,2026.0,Full Demolition,9
+BK1703,2021.0,Foundation,7
+BK1703,2022.0,Earth Work,1
+BK1703,2022.0,Foundation,4
+BK1703,2023.0,Earth Work,2
+BK1703,2024.0,Foundation,2
+BK1703,2025.0,Earth Work,5
+BK1703,2025.0,Foundation,10
+BK1703,2025.0,Full Demolition,6
+BK1703,2026.0,Earth Work,1
+BK1703,2026.0,Foundation,2
+BK1703,2026.0,Full Demolition,7
+BK1704,2023.0,Foundation,2
+BK1704,2024.0,Earth Work,1
+BK1704,2025.0,Earth Work,1
+BK1704,2025.0,Full Demolition,1
+BK1704,2026.0,Earth Work,3
+BK1704,2026.0,Foundation,2
+BK1704,2026.0,Full Demolition,3
+BK1801,2021.0,Foundation,2
+BK1801,2022.0,Foundation,4
+BK1801,2023.0,Foundation,2
+BK1801,2024.0,Foundation,5
+BK1801,2024.0,Full Demolition,7
+BK1801,2025.0,Earth Work,1
+BK1801,2025.0,Foundation,7
+BK1801,2025.0,Full Demolition,4
+BK1801,2026.0,Earth Work,3
+BK1801,2026.0,Foundation,4
+BK1801,2026.0,Full Demolition,4
+BK1802,2021.0,Foundation,3
+BK1802,2022.0,Foundation,11
+BK1802,2023.0,Foundation,9
+BK1802,2023.0,Full Demolition,1
+BK1802,2024.0,Earth Work,1
+BK1802,2024.0,Foundation,9
+BK1802,2024.0,Full Demolition,3
+BK1802,2025.0,Earth Work,2
+BK1802,2025.0,Foundation,14
+BK1802,2025.0,Full Demolition,1
+BK1802,2026.0,Earth Work,1
+BK1802,2026.0,Foundation,11
+BK1802,2026.0,Full Demolition,4
+BK1803,2021.0,Earth Work,1
+BK1803,2021.0,Foundation,2
+BK1803,2022.0,Earth Work,3
+BK1803,2022.0,Foundation,8
+BK1803,2023.0,Earth Work,1
+BK1803,2023.0,Foundation,4
+BK1803,2023.0,Full Demolition,1
+BK1803,2024.0,Earth Work,1
+BK1803,2024.0,Foundation,3
+BK1803,2024.0,Full Demolition,4
+BK1803,2025.0,Earth Work,1
+BK1803,2025.0,Foundation,6
+BK1803,2025.0,Full Demolition,2
+BK1803,2026.0,Earth Work,8
+BK1803,2026.0,Foundation,6
+BK1803,2026.0,Full Demolition,4
+BK5591,2025.0,Foundation,1
+BK5591,2026.0,Earth Work,6
+BK5591,2026.0,Foundation,3
+BK5691,2023.0,Foundation,1
+BX0101,2021.0,Earth Work,1
+BX0101,2021.0,Foundation,3
+BX0101,2022.0,Earth Work,6
+BX0101,2022.0,Foundation,9
+BX0101,2023.0,Earth Work,6
+BX0101,2023.0,Foundation,6
+BX0101,2023.0,Full Demolition,3
+BX0101,2024.0,Earth Work,3
+BX0101,2024.0,Foundation,6
+BX0101,2024.0,Full Demolition,3
+BX0101,2025.0,Earth Work,1
+BX0101,2025.0,Foundation,6
+BX0101,2025.0,Full Demolition,4
+BX0101,2026.0,Earth Work,1
+BX0101,2026.0,Foundation,11
+BX0101,2026.0,Full Demolition,5
+BX0102,2021.0,Earth Work,1
+BX0102,2021.0,Foundation,2
+BX0102,2022.0,Earth Work,3
+BX0102,2022.0,Foundation,6
+BX0102,2023.0,Earth Work,1
+BX0102,2023.0,Foundation,8
+BX0102,2023.0,Full Demolition,4
+BX0102,2024.0,Foundation,3
+BX0102,2024.0,Full Demolition,6
+BX0102,2025.0,Earth Work,1
+BX0102,2025.0,Foundation,4
+BX0102,2025.0,Full Demolition,3
+BX0102,2026.0,Earth Work,5
+BX0102,2026.0,Foundation,15
+BX0102,2026.0,Full Demolition,5
+BX0201,2021.0,Earth Work,2
+BX0201,2021.0,Foundation,2
+BX0201,2022.0,Earth Work,4
+BX0201,2022.0,Foundation,10
+BX0201,2023.0,Earth Work,3
+BX0201,2023.0,Foundation,5
+BX0201,2023.0,Full Demolition,1
+BX0201,2024.0,Earth Work,2
+BX0201,2024.0,Foundation,5
+BX0201,2024.0,Full Demolition,3
+BX0201,2025.0,Earth Work,3
+BX0201,2025.0,Foundation,3
+BX0201,2025.0,Full Demolition,16
+BX0201,2026.0,Earth Work,2
+BX0201,2026.0,Foundation,3
+BX0201,2026.0,Full Demolition,3
+BX0202,2021.0,Earth Work,3
+BX0202,2021.0,Foundation,2
+BX0202,2022.0,Earth Work,2
+BX0202,2022.0,Foundation,4
+BX0202,2023.0,Foundation,2
+BX0202,2023.0,Full Demolition,2
+BX0202,2024.0,Foundation,2
+BX0202,2024.0,Full Demolition,3
+BX0202,2025.0,Earth Work,2
+BX0202,2025.0,Foundation,6
+BX0202,2025.0,Full Demolition,3
+BX0202,2026.0,Earth Work,1
+BX0202,2026.0,Foundation,5
+BX0202,2026.0,Full Demolition,5
+BX0301,2021.0,Foundation,3
+BX0301,2022.0,Earth Work,4
+BX0301,2022.0,Foundation,7
+BX0301,2023.0,Foundation,5
+BX0301,2023.0,Full Demolition,3
+BX0301,2024.0,Earth Work,4
+BX0301,2024.0,Foundation,5
+BX0301,2024.0,Full Demolition,2
+BX0301,2025.0,Earth Work,1
+BX0301,2025.0,Foundation,2
+BX0301,2025.0,Full Demolition,2
+BX0301,2026.0,Earth Work,1
+BX0301,2026.0,Foundation,5
+BX0301,2026.0,Full Demolition,2
+BX0302,2021.0,Foundation,1
+BX0302,2022.0,Foundation,1
+BX0302,2023.0,Earth Work,3
+BX0302,2023.0,Foundation,2
+BX0302,2025.0,Earth Work,3
+BX0302,2025.0,Foundation,3
+BX0302,2025.0,Full Demolition,1
+BX0302,2026.0,Earth Work,2
+BX0302,2026.0,Foundation,2
+BX0303,2021.0,Foundation,1
+BX0303,2022.0,Earth Work,7
+BX0303,2022.0,Foundation,5
+BX0303,2023.0,Earth Work,3
+BX0303,2023.0,Foundation,7
+BX0303,2023.0,Full Demolition,1
+BX0303,2024.0,Foundation,5
+BX0303,2024.0,Full Demolition,6
+BX0303,2025.0,Earth Work,5
+BX0303,2025.0,Foundation,3
+BX0303,2025.0,Full Demolition,12
+BX0303,2026.0,Earth Work,1
+BX0303,2026.0,Foundation,11
+BX0303,2026.0,Full Demolition,9
+BX0391,2026.0,Foundation,1
+BX0401,2021.0,Earth Work,4
+BX0401,2021.0,Foundation,1
+BX0401,2022.0,Earth Work,4
+BX0401,2022.0,Foundation,10
+BX0401,2023.0,Earth Work,1
+BX0401,2023.0,Foundation,5
+BX0401,2024.0,Foundation,4
+BX0401,2024.0,Full Demolition,5
+BX0401,2025.0,Foundation,9
+BX0401,2025.0,Full Demolition,3
+BX0401,2026.0,Earth Work,4
+BX0401,2026.0,Foundation,13
+BX0401,2026.0,Full Demolition,1
+BX0402,2021.0,Foundation,2
+BX0402,2022.0,Earth Work,5
+BX0402,2022.0,Foundation,11
+BX0402,2023.0,Earth Work,1
+BX0402,2023.0,Foundation,4
+BX0402,2024.0,Earth Work,2
+BX0402,2024.0,Foundation,2
+BX0402,2024.0,Full Demolition,5
+BX0402,2025.0,Earth Work,2
+BX0402,2025.0,Foundation,4
+BX0402,2025.0,Full Demolition,5
+BX0402,2026.0,Earth Work,1
+BX0402,2026.0,Foundation,9
+BX0402,2026.0,Full Demolition,10
+BX0403,2021.0,Earth Work,2
+BX0403,2021.0,Foundation,2
+BX0403,2022.0,Earth Work,4
+BX0403,2022.0,Foundation,23
+BX0403,2023.0,Earth Work,2
+BX0403,2023.0,Foundation,3
+BX0403,2024.0,Earth Work,1
+BX0403,2024.0,Foundation,6
+BX0403,2024.0,Full Demolition,3
+BX0403,2025.0,Earth Work,1
+BX0403,2025.0,Foundation,3
+BX0403,2025.0,Full Demolition,7
+BX0403,2026.0,Earth Work,4
+BX0403,2026.0,Foundation,7
+BX0403,2026.0,Full Demolition,4
+BX0501,2021.0,Earth Work,1
+BX0501,2022.0,Earth Work,3
+BX0501,2022.0,Foundation,20
+BX0501,2023.0,Earth Work,4
+BX0501,2023.0,Foundation,11
+BX0501,2023.0,Full Demolition,2
+BX0501,2024.0,Earth Work,1
+BX0501,2024.0,Foundation,6
+BX0501,2024.0,Full Demolition,3
+BX0501,2025.0,Earth Work,4
+BX0501,2025.0,Foundation,6
+BX0501,2025.0,Full Demolition,7
+BX0501,2026.0,Earth Work,2
+BX0501,2026.0,Foundation,4
+BX0501,2026.0,Full Demolition,2
+BX0502,2021.0,Earth Work,1
+BX0502,2022.0,Earth Work,11
+BX0502,2022.0,Foundation,26
+BX0502,2023.0,Earth Work,4
+BX0502,2023.0,Foundation,7
+BX0502,2023.0,Full Demolition,6
+BX0502,2024.0,Earth Work,4
+BX0502,2024.0,Foundation,4
+BX0502,2024.0,Full Demolition,12
+BX0502,2025.0,Earth Work,2
+BX0502,2025.0,Foundation,8
+BX0502,2025.0,Full Demolition,19
+BX0502,2026.0,Earth Work,5
+BX0502,2026.0,Foundation,6
+BX0502,2026.0,Full Demolition,7
+BX0503,2021.0,Foundation,6
+BX0503,2022.0,Earth Work,2
+BX0503,2022.0,Foundation,4
+BX0503,2023.0,Earth Work,2
+BX0503,2023.0,Foundation,2
+BX0503,2023.0,Full Demolition,1
+BX0503,2024.0,Foundation,4
+BX0503,2025.0,Earth Work,1
+BX0503,2025.0,Foundation,1
+BX0503,2025.0,Full Demolition,4
+BX0503,2026.0,Earth Work,1
+BX0503,2026.0,Foundation,4
+BX0503,2026.0,Full Demolition,8
+BX0601,2022.0,Earth Work,3
+BX0601,2022.0,Foundation,1
+BX0601,2023.0,Earth Work,2
+BX0601,2024.0,Foundation,1
+BX0601,2024.0,Full Demolition,4
+BX0601,2025.0,Foundation,2
+BX0601,2026.0,Earth Work,1
+BX0601,2026.0,Foundation,1
+BX0601,2026.0,Full Demolition,7
+BX0602,2021.0,Foundation,2
+BX0602,2022.0,Earth Work,2
+BX0602,2022.0,Foundation,9
+BX0602,2023.0,Earth Work,4
+BX0602,2023.0,Foundation,3
+BX0602,2023.0,Full Demolition,5
+BX0602,2024.0,Earth Work,2
+BX0602,2024.0,Foundation,6
+BX0602,2024.0,Full Demolition,6
+BX0602,2025.0,Earth Work,3
+BX0602,2025.0,Foundation,8
+BX0602,2025.0,Full Demolition,14
+BX0602,2026.0,Earth Work,8
+BX0602,2026.0,Foundation,14
+BX0602,2026.0,Full Demolition,21
+BX0603,2022.0,Earth Work,5
+BX0603,2022.0,Foundation,12
+BX0603,2023.0,Earth Work,1
+BX0603,2023.0,Foundation,4
+BX0603,2023.0,Full Demolition,2
+BX0603,2024.0,Foundation,6
+BX0603,2024.0,Full Demolition,7
+BX0603,2025.0,Earth Work,1
+BX0603,2025.0,Foundation,9
+BX0603,2025.0,Full Demolition,13
+BX0603,2026.0,Earth Work,5
+BX0603,2026.0,Foundation,7
+BX0603,2026.0,Full Demolition,7
+BX0701,2021.0,Earth Work,1
+BX0701,2022.0,Earth Work,2
+BX0701,2022.0,Foundation,7
+BX0701,2023.0,Earth Work,1
+BX0701,2023.0,Foundation,5
+BX0701,2024.0,Foundation,4
+BX0701,2024.0,Full Demolition,7
+BX0701,2025.0,Foundation,3
+BX0701,2025.0,Full Demolition,2
+BX0701,2026.0,Earth Work,1
+BX0701,2026.0,Foundation,10
+BX0701,2026.0,Full Demolition,1
+BX0702,2021.0,Earth Work,2
+BX0702,2021.0,Foundation,5
+BX0702,2022.0,Earth Work,10
+BX0702,2022.0,Foundation,17
+BX0702,2023.0,Earth Work,2
+BX0702,2023.0,Foundation,3
+BX0702,2023.0,Full Demolition,5
+BX0702,2024.0,Earth Work,2
+BX0702,2024.0,Foundation,6
+BX0702,2024.0,Full Demolition,11
+BX0702,2025.0,Earth Work,5
+BX0702,2025.0,Foundation,9
+BX0702,2025.0,Full Demolition,14
+BX0702,2026.0,Earth Work,2
+BX0702,2026.0,Foundation,12
+BX0702,2026.0,Full Demolition,34
+BX0703,2022.0,Earth Work,1
+BX0703,2022.0,Foundation,12
+BX0703,2023.0,Foundation,1
+BX0703,2023.0,Full Demolition,2
+BX0703,2024.0,Earth Work,1
+BX0703,2024.0,Foundation,3
+BX0703,2024.0,Full Demolition,2
+BX0703,2025.0,Earth Work,1
+BX0703,2025.0,Foundation,1
+BX0703,2025.0,Full Demolition,3
+BX0703,2026.0,Earth Work,4
+BX0703,2026.0,Foundation,4
+BX0703,2026.0,Full Demolition,5
+BX0801,2022.0,Earth Work,2
+BX0801,2022.0,Foundation,16
+BX0801,2023.0,Earth Work,1
+BX0801,2023.0,Foundation,3
+BX0801,2024.0,Earth Work,1
+BX0801,2024.0,Foundation,3
+BX0801,2024.0,Full Demolition,4
+BX0801,2025.0,Earth Work,3
+BX0801,2025.0,Foundation,4
+BX0801,2025.0,Full Demolition,6
+BX0801,2026.0,Earth Work,2
+BX0801,2026.0,Foundation,4
+BX0801,2026.0,Full Demolition,3
+BX0802,2022.0,Earth Work,1
+BX0802,2022.0,Foundation,9
+BX0802,2023.0,Earth Work,3
+BX0802,2023.0,Foundation,3
+BX0802,2024.0,Earth Work,4
+BX0802,2024.0,Foundation,2
+BX0802,2024.0,Full Demolition,4
+BX0802,2025.0,Earth Work,4
+BX0802,2025.0,Foundation,3
+BX0802,2025.0,Full Demolition,1
+BX0802,2026.0,Earth Work,4
+BX0802,2026.0,Foundation,5
+BX0802,2026.0,Full Demolition,2
+BX0803,2021.0,Earth Work,1
+BX0803,2021.0,Foundation,3
+BX0803,2022.0,Earth Work,1
+BX0803,2022.0,Foundation,3
+BX0803,2023.0,Earth Work,2
+BX0803,2023.0,Foundation,5
+BX0803,2023.0,Full Demolition,1
+BX0803,2024.0,Earth Work,2
+BX0803,2024.0,Foundation,6
+BX0803,2024.0,Full Demolition,1
+BX0803,2025.0,Earth Work,2
+BX0803,2025.0,Foundation,8
+BX0803,2025.0,Full Demolition,2
+BX0803,2026.0,Earth Work,8
+BX0803,2026.0,Foundation,14
+BX0803,2026.0,Full Demolition,3
+BX0901,2021.0,Earth Work,3
+BX0901,2021.0,Foundation,3
+BX0901,2022.0,Earth Work,2
+BX0901,2022.0,Foundation,4
+BX0901,2023.0,Foundation,1
+BX0901,2024.0,Foundation,4
+BX0901,2024.0,Full Demolition,1
+BX0901,2025.0,Earth Work,1
+BX0901,2025.0,Foundation,1
+BX0901,2025.0,Full Demolition,5
+BX0901,2026.0,Earth Work,1
+BX0901,2026.0,Foundation,8
+BX0901,2026.0,Full Demolition,2
+BX0902,2021.0,Foundation,1
+BX0902,2022.0,Foundation,3
+BX0902,2023.0,Earth Work,3
+BX0902,2023.0,Foundation,8
+BX0902,2023.0,Full Demolition,2
+BX0902,2024.0,Earth Work,5
+BX0902,2024.0,Foundation,6
+BX0902,2024.0,Full Demolition,1
+BX0902,2025.0,Earth Work,1
+BX0902,2025.0,Foundation,3
+BX0902,2025.0,Full Demolition,4
+BX0902,2026.0,Earth Work,6
+BX0902,2026.0,Foundation,10
+BX0902,2026.0,Full Demolition,1
+BX0903,2022.0,Earth Work,1
+BX0903,2022.0,Foundation,1
+BX0903,2023.0,Foundation,2
+BX0903,2024.0,Earth Work,2
+BX0903,2024.0,Foundation,4
+BX0903,2024.0,Full Demolition,2
+BX0903,2025.0,Earth Work,1
+BX0903,2025.0,Foundation,3
+BX0903,2025.0,Full Demolition,4
+BX0903,2026.0,Earth Work,3
+BX0903,2026.0,Foundation,1
+BX0903,2026.0,Full Demolition,2
+BX0904,2022.0,Earth Work,2
+BX0904,2022.0,Foundation,3
+BX0904,2024.0,Foundation,1
+BX0904,2025.0,Foundation,1
+BX0904,2025.0,Full Demolition,1
+BX0904,2026.0,Earth Work,1
+BX0904,2026.0,Foundation,3
+BX0991,2022.0,Foundation,1
+BX1001,2021.0,Earth Work,1
+BX1001,2021.0,Foundation,1
+BX1001,2022.0,Foundation,6
+BX1001,2023.0,Earth Work,1
+BX1001,2023.0,Foundation,4
+BX1001,2025.0,Earth Work,2
+BX1001,2025.0,Full Demolition,1
+BX1001,2026.0,Earth Work,1
+BX1001,2026.0,Foundation,1
+BX1001,2026.0,Full Demolition,1
+BX1002,2021.0,Foundation,1
+BX1002,2022.0,Earth Work,3
+BX1002,2022.0,Foundation,9
+BX1002,2023.0,Earth Work,3
+BX1002,2023.0,Foundation,10
+BX1002,2023.0,Full Demolition,1
+BX1002,2024.0,Earth Work,1
+BX1002,2024.0,Foundation,7
+BX1002,2024.0,Full Demolition,2
+BX1002,2025.0,Earth Work,4
+BX1002,2025.0,Foundation,7
+BX1002,2025.0,Full Demolition,3
+BX1002,2026.0,Earth Work,4
+BX1002,2026.0,Foundation,9
+BX1002,2026.0,Full Demolition,3
+BX1003,2022.0,Earth Work,3
+BX1003,2022.0,Foundation,3
+BX1003,2023.0,Earth Work,2
+BX1003,2023.0,Foundation,7
+BX1003,2023.0,Full Demolition,3
+BX1003,2024.0,Earth Work,2
+BX1003,2024.0,Foundation,11
+BX1003,2024.0,Full Demolition,2
+BX1003,2025.0,Foundation,10
+BX1003,2025.0,Full Demolition,10
+BX1003,2026.0,Earth Work,3
+BX1003,2026.0,Foundation,8
+BX1003,2026.0,Full Demolition,2
+BX1004,2023.0,Earth Work,1
+BX1004,2023.0,Foundation,1
+BX1004,2024.0,Full Demolition,1
+BX1004,2025.0,Earth Work,2
+BX1004,2025.0,Foundation,1
+BX1004,2026.0,Earth Work,1
+BX1004,2026.0,Foundation,1
+BX1101,2022.0,Earth Work,1
+BX1101,2022.0,Foundation,3
+BX1101,2023.0,Earth Work,4
+BX1101,2023.0,Foundation,5
+BX1101,2024.0,Earth Work,3
+BX1101,2024.0,Foundation,2
+BX1101,2024.0,Full Demolition,1
+BX1101,2025.0,Foundation,2
+BX1101,2025.0,Full Demolition,4
+BX1101,2026.0,Earth Work,3
+BX1101,2026.0,Foundation,2
+BX1101,2026.0,Full Demolition,4
+BX1102,2022.0,Foundation,2
+BX1102,2024.0,Earth Work,2
+BX1102,2024.0,Foundation,3
+BX1102,2025.0,Earth Work,2
+BX1102,2025.0,Foundation,3
+BX1102,2025.0,Full Demolition,2
+BX1102,2026.0,Earth Work,3
+BX1102,2026.0,Foundation,5
+BX1102,2026.0,Full Demolition,2
+BX1103,2022.0,Earth Work,7
+BX1103,2022.0,Foundation,3
+BX1103,2023.0,Earth Work,1
+BX1103,2023.0,Foundation,6
+BX1103,2023.0,Full Demolition,1
+BX1103,2024.0,Earth Work,2
+BX1103,2024.0,Foundation,3
+BX1103,2024.0,Full Demolition,5
+BX1103,2025.0,Earth Work,3
+BX1103,2025.0,Foundation,7
+BX1103,2025.0,Full Demolition,3
+BX1103,2026.0,Earth Work,3
+BX1103,2026.0,Foundation,3
+BX1104,2021.0,Foundation,3
+BX1104,2022.0,Earth Work,2
+BX1104,2022.0,Foundation,5
+BX1104,2023.0,Full Demolition,2
+BX1104,2024.0,Earth Work,1
+BX1104,2024.0,Foundation,4
+BX1104,2024.0,Full Demolition,10
+BX1104,2025.0,Earth Work,1
+BX1104,2025.0,Foundation,7
+BX1104,2025.0,Full Demolition,4
+BX1104,2026.0,Earth Work,2
+BX1161,2021.0,Earth Work,1
+BX1161,2022.0,Foundation,1
+BX1161,2023.0,Foundation,1
+BX1201,2021.0,Foundation,3
+BX1201,2022.0,Earth Work,6
+BX1201,2022.0,Foundation,18
+BX1201,2023.0,Earth Work,4
+BX1201,2023.0,Foundation,8
+BX1201,2023.0,Full Demolition,4
+BX1201,2024.0,Earth Work,3
+BX1201,2024.0,Foundation,16
+BX1201,2024.0,Full Demolition,14
+BX1201,2025.0,Earth Work,7
+BX1201,2025.0,Foundation,14
+BX1201,2025.0,Full Demolition,15
+BX1201,2026.0,Earth Work,4
+BX1201,2026.0,Foundation,9
+BX1201,2026.0,Full Demolition,11
+BX1202,2021.0,Foundation,4
+BX1202,2022.0,Earth Work,3
+BX1202,2022.0,Foundation,10
+BX1202,2023.0,Earth Work,7
+BX1202,2023.0,Foundation,7
+BX1202,2023.0,Full Demolition,4
+BX1202,2024.0,Earth Work,1
+BX1202,2024.0,Foundation,11
+BX1202,2024.0,Full Demolition,1
+BX1202,2025.0,Earth Work,7
+BX1202,2025.0,Foundation,9
+BX1202,2025.0,Full Demolition,11
+BX1202,2026.0,Earth Work,10
+BX1202,2026.0,Foundation,11
+BX1202,2026.0,Full Demolition,8
+BX1203,2021.0,Foundation,1
+BX1203,2022.0,Earth Work,1
+BX1203,2022.0,Foundation,9
+BX1203,2023.0,Earth Work,1
+BX1203,2023.0,Foundation,8
+BX1203,2024.0,Earth Work,2
+BX1203,2024.0,Foundation,4
+BX1203,2024.0,Full Demolition,4
+BX1203,2025.0,Earth Work,7
+BX1203,2025.0,Foundation,8
+BX1203,2025.0,Full Demolition,5
+BX1203,2026.0,Earth Work,4
+BX1203,2026.0,Foundation,4
+BX1203,2026.0,Full Demolition,9
+BX1271,2022.0,Foundation,1
+BX2691,2026.0,Earth Work,1
+BX2791,2022.0,Earth Work,1
+BX2791,2025.0,Foundation,2
+BX2791,2026.0,Earth Work,1
+BX2891,2023.0,Foundation,1
+BX2891,2024.0,Earth Work,1
+BX2891,2024.0,Foundation,1
+BX2891,2025.0,Earth Work,2
+BX2891,2025.0,Foundation,3
+BX2891,2026.0,Foundation,1
+MN0101,2021.0,Earth Work,1
+MN0101,2022.0,Foundation,2
+MN0101,2023.0,Earth Work,2
+MN0101,2023.0,Foundation,7
+MN0101,2024.0,Earth Work,6
+MN0101,2024.0,Foundation,5
+MN0101,2024.0,Full Demolition,1
+MN0101,2025.0,Earth Work,1
+MN0101,2025.0,Foundation,3
+MN0101,2026.0,Earth Work,5
+MN0101,2026.0,Foundation,7
+MN0101,2026.0,Full Demolition,1
+MN0102,2021.0,Earth Work,1
+MN0102,2021.0,Foundation,1
+MN0102,2022.0,Foundation,6
+MN0102,2023.0,Foundation,1
+MN0102,2024.0,Earth Work,1
+MN0102,2024.0,Foundation,4
+MN0102,2025.0,Foundation,5
+MN0102,2025.0,Full Demolition,3
+MN0102,2026.0,Earth Work,4
+MN0102,2026.0,Foundation,6
+MN0102,2026.0,Full Demolition,2
+MN0191,2022.0,Foundation,1
+MN0191,2025.0,Earth Work,1
+MN0191,2025.0,Foundation,2
+MN0191,2026.0,Earth Work,1
+MN0191,2026.0,Foundation,3
+MN0201,2021.0,Foundation,1
+MN0201,2022.0,Foundation,6
+MN0201,2023.0,Earth Work,2
+MN0201,2023.0,Foundation,8
+MN0201,2024.0,Foundation,2
+MN0201,2024.0,Full Demolition,8
+MN0201,2025.0,Earth Work,2
+MN0201,2025.0,Foundation,13
+MN0201,2025.0,Full Demolition,1
+MN0201,2026.0,Foundation,7
+MN0201,2026.0,Full Demolition,2
+MN0202,2021.0,Earth Work,1
+MN0202,2021.0,Foundation,2
+MN0202,2022.0,Earth Work,2
+MN0202,2022.0,Foundation,6
+MN0202,2023.0,Foundation,4
+MN0202,2024.0,Earth Work,1
+MN0202,2024.0,Foundation,8
+MN0202,2024.0,Full Demolition,1
+MN0202,2025.0,Foundation,10
+MN0202,2025.0,Full Demolition,1
+MN0202,2026.0,Foundation,6
+MN0203,2021.0,Earth Work,1
+MN0203,2021.0,Foundation,1
+MN0203,2022.0,Foundation,12
+MN0203,2023.0,Earth Work,1
+MN0203,2023.0,Foundation,17
+MN0203,2024.0,Earth Work,5
+MN0203,2024.0,Foundation,18
+MN0203,2025.0,Earth Work,2
+MN0203,2025.0,Foundation,26
+MN0203,2025.0,Full Demolition,1
+MN0203,2026.0,Foundation,19
+MN0301,2022.0,Foundation,3
+MN0301,2023.0,Earth Work,2
+MN0301,2023.0,Foundation,1
+MN0301,2024.0,Earth Work,1
+MN0301,2024.0,Full Demolition,1
+MN0301,2025.0,Foundation,2
+MN0301,2026.0,Foundation,2
+MN0301,2026.0,Full Demolition,2
+MN0302,2021.0,Foundation,1
+MN0302,2022.0,Earth Work,9
+MN0302,2022.0,Foundation,4
+MN0302,2023.0,Earth Work,1
+MN0302,2023.0,Foundation,1
+MN0302,2023.0,Full Demolition,1
+MN0302,2024.0,Earth Work,3
+MN0302,2024.0,Foundation,5
+MN0302,2025.0,Earth Work,1
+MN0302,2025.0,Foundation,8
+MN0302,2025.0,Full Demolition,2
+MN0302,2026.0,Earth Work,1
+MN0302,2026.0,Foundation,3
+MN0302,2026.0,Full Demolition,1
+MN0303,2021.0,Foundation,1
+MN0303,2022.0,Earth Work,1
+MN0303,2022.0,Foundation,5
+MN0303,2023.0,Foundation,5
+MN0303,2024.0,Earth Work,1
+MN0303,2024.0,Foundation,5
+MN0303,2024.0,Full Demolition,8
+MN0303,2025.0,Earth Work,2
+MN0303,2025.0,Foundation,4
+MN0303,2026.0,Earth Work,2
+MN0303,2026.0,Foundation,5
+MN0303,2026.0,Full Demolition,4
+MN0401,2021.0,Foundation,4
+MN0401,2022.0,Earth Work,3
+MN0401,2022.0,Foundation,8
+MN0401,2023.0,Earth Work,3
+MN0401,2023.0,Foundation,6
+MN0401,2024.0,Earth Work,4
+MN0401,2024.0,Foundation,10
+MN0401,2024.0,Full Demolition,10
+MN0401,2025.0,Earth Work,3
+MN0401,2025.0,Foundation,8
+MN0401,2025.0,Full Demolition,4
+MN0401,2026.0,Earth Work,2
+MN0401,2026.0,Foundation,11
+MN0401,2026.0,Full Demolition,9
+MN0402,2021.0,Earth Work,1
+MN0402,2022.0,Earth Work,1
+MN0402,2022.0,Foundation,3
+MN0402,2023.0,Earth Work,1
+MN0402,2023.0,Foundation,6
+MN0402,2023.0,Full Demolition,1
+MN0402,2024.0,Earth Work,4
+MN0402,2024.0,Foundation,14
+MN0402,2024.0,Full Demolition,1
+MN0402,2025.0,Earth Work,1
+MN0402,2025.0,Foundation,9
+MN0402,2025.0,Full Demolition,2
+MN0402,2026.0,Foundation,6
+MN0402,2026.0,Full Demolition,17
+MN0501,2021.0,Foundation,1
+MN0501,2022.0,Foundation,1
+MN0501,2023.0,Earth Work,2
+MN0501,2023.0,Foundation,5
+MN0501,2024.0,Earth Work,1
+MN0501,2024.0,Foundation,8
+MN0501,2024.0,Full Demolition,7
+MN0501,2025.0,Foundation,9
+MN0501,2026.0,Foundation,6
+MN0501,2026.0,Full Demolition,2
+MN0502,2021.0,Earth Work,1
+MN0502,2021.0,Foundation,4
+MN0502,2022.0,Earth Work,2
+MN0502,2022.0,Foundation,8
+MN0502,2023.0,Earth Work,3
+MN0502,2023.0,Foundation,11
+MN0502,2023.0,Full Demolition,1
+MN0502,2024.0,Earth Work,2
+MN0502,2024.0,Foundation,4
+MN0502,2024.0,Full Demolition,1
+MN0502,2025.0,Earth Work,4
+MN0502,2025.0,Foundation,12
+MN0502,2025.0,Full Demolition,3
+MN0502,2026.0,Foundation,7
+MN0502,2026.0,Full Demolition,9
+MN0601,2023.0,Earth Work,1
+MN0601,2023.0,Foundation,1
+MN0601,2025.0,Foundation,1
+MN0601,2026.0,Earth Work,1
+MN0601,2026.0,Foundation,1
+MN0602,2022.0,Foundation,5
+MN0602,2023.0,Foundation,3
+MN0602,2024.0,Earth Work,1
+MN0602,2024.0,Foundation,4
+MN0602,2024.0,Full Demolition,2
+MN0602,2025.0,Foundation,4
+MN0602,2025.0,Full Demolition,8
+MN0602,2026.0,Foundation,4
+MN0602,2026.0,Full Demolition,1
+MN0603,2022.0,Earth Work,2
+MN0603,2022.0,Foundation,6
+MN0603,2023.0,Earth Work,3
+MN0603,2023.0,Foundation,2
+MN0603,2024.0,Earth Work,2
+MN0603,2024.0,Foundation,5
+MN0603,2025.0,Foundation,1
+MN0603,2025.0,Full Demolition,2
+MN0603,2026.0,Foundation,3
+MN0603,2026.0,Full Demolition,2
+MN0604,2021.0,Foundation,1
+MN0604,2022.0,Earth Work,1
+MN0604,2022.0,Foundation,6
+MN0604,2023.0,Foundation,2
+MN0604,2024.0,Earth Work,1
+MN0604,2024.0,Foundation,4
+MN0604,2024.0,Full Demolition,5
+MN0604,2025.0,Earth Work,1
+MN0604,2025.0,Foundation,5
+MN0604,2025.0,Full Demolition,3
+MN0604,2026.0,Foundation,3
+MN0604,2026.0,Full Demolition,3
+MN0701,2021.0,Earth Work,2
+MN0701,2022.0,Earth Work,1
+MN0701,2022.0,Foundation,4
+MN0701,2023.0,Earth Work,2
+MN0701,2023.0,Foundation,2
+MN0701,2024.0,Earth Work,1
+MN0701,2024.0,Foundation,4
+MN0701,2025.0,Foundation,6
+MN0701,2025.0,Full Demolition,3
+MN0701,2026.0,Earth Work,7
+MN0701,2026.0,Foundation,2
+MN0701,2026.0,Full Demolition,2
+MN0702,2021.0,Foundation,1
+MN0702,2022.0,Earth Work,4
+MN0702,2022.0,Foundation,5
+MN0702,2023.0,Earth Work,1
+MN0702,2023.0,Foundation,11
+MN0702,2024.0,Earth Work,1
+MN0702,2024.0,Foundation,10
+MN0702,2024.0,Full Demolition,4
+MN0702,2025.0,Foundation,7
+MN0702,2025.0,Full Demolition,1
+MN0702,2026.0,Earth Work,1
+MN0702,2026.0,Foundation,9
+MN0702,2026.0,Full Demolition,3
+MN0703,2021.0,Foundation,1
+MN0703,2022.0,Foundation,3
+MN0703,2023.0,Foundation,3
+MN0703,2024.0,Foundation,2
+MN0703,2025.0,Foundation,1
+MN0703,2026.0,Foundation,3
+MN0703,2026.0,Full Demolition,1
+MN0801,2021.0,Earth Work,1
+MN0801,2021.0,Foundation,3
+MN0801,2022.0,Earth Work,1
+MN0801,2022.0,Foundation,5
+MN0801,2023.0,Earth Work,2
+MN0801,2023.0,Foundation,7
+MN0801,2024.0,Foundation,3
+MN0801,2024.0,Full Demolition,3
+MN0801,2025.0,Foundation,7
+MN0801,2025.0,Full Demolition,13
+MN0801,2026.0,Earth Work,2
+MN0801,2026.0,Foundation,8
+MN0801,2026.0,Full Demolition,5
+MN0802,2021.0,Foundation,2
+MN0802,2022.0,Earth Work,1
+MN0802,2022.0,Foundation,10
+MN0802,2023.0,Foundation,12
+MN0802,2024.0,Earth Work,4
+MN0802,2024.0,Foundation,21
+MN0802,2024.0,Full Demolition,5
+MN0802,2025.0,Earth Work,1
+MN0802,2025.0,Foundation,27
+MN0802,2025.0,Full Demolition,10
+MN0802,2026.0,Earth Work,3
+MN0802,2026.0,Foundation,16
+MN0802,2026.0,Full Demolition,9
+MN0803,2021.0,Earth Work,1
+MN0803,2021.0,Foundation,1
+MN0803,2022.0,Earth Work,3
+MN0803,2022.0,Foundation,4
+MN0803,2023.0,Earth Work,1
+MN0803,2023.0,Foundation,6
+MN0803,2023.0,Full Demolition,2
+MN0803,2024.0,Foundation,7
+MN0803,2024.0,Full Demolition,4
+MN0803,2025.0,Earth Work,3
+MN0803,2025.0,Foundation,3
+MN0803,2025.0,Full Demolition,2
+MN0803,2026.0,Foundation,4
+MN0803,2026.0,Full Demolition,4
+MN0901,2021.0,Foundation,2
+MN0901,2022.0,Foundation,1
+MN0901,2023.0,Earth Work,2
+MN0901,2023.0,Foundation,3
+MN0901,2024.0,Earth Work,3
+MN0901,2024.0,Foundation,4
+MN0901,2025.0,Foundation,3
+MN0901,2026.0,Foundation,2
+MN0902,2022.0,Earth Work,1
+MN0902,2022.0,Foundation,1
+MN0902,2024.0,Foundation,3
+MN0902,2024.0,Full Demolition,2
+MN0902,2025.0,Foundation,2
+MN0902,2026.0,Earth Work,2
+MN0902,2026.0,Foundation,7
+MN0903,2022.0,Earth Work,1
+MN0903,2022.0,Foundation,3
+MN0903,2023.0,Full Demolition,3
+MN0903,2024.0,Earth Work,1
+MN0903,2024.0,Foundation,1
+MN0903,2024.0,Full Demolition,2
+MN0903,2025.0,Earth Work,1
+MN0903,2025.0,Foundation,2
+MN1001,2022.0,Earth Work,1
+MN1001,2022.0,Foundation,4
+MN1001,2023.0,Foundation,2
+MN1001,2023.0,Full Demolition,2
+MN1001,2024.0,Foundation,4
+MN1001,2025.0,Earth Work,1
+MN1001,2025.0,Full Demolition,2
+MN1001,2026.0,Foundation,4
+MN1001,2026.0,Full Demolition,4
+MN1002,2021.0,Foundation,2
+MN1002,2022.0,Earth Work,3
+MN1002,2022.0,Foundation,8
+MN1002,2023.0,Foundation,6
+MN1002,2023.0,Full Demolition,1
+MN1002,2024.0,Earth Work,2
+MN1002,2024.0,Foundation,5
+MN1002,2025.0,Earth Work,5
+MN1002,2025.0,Foundation,5
+MN1002,2025.0,Full Demolition,2
+MN1002,2026.0,Earth Work,3
+MN1002,2026.0,Foundation,8
+MN1002,2026.0,Full Demolition,6
+MN1101,2021.0,Foundation,1
+MN1101,2022.0,Earth Work,1
+MN1101,2022.0,Foundation,5
+MN1101,2023.0,Earth Work,2
+MN1101,2023.0,Foundation,4
+MN1101,2023.0,Full Demolition,4
+MN1101,2024.0,Earth Work,2
+MN1101,2024.0,Foundation,5
+MN1101,2025.0,Foundation,3
+MN1101,2025.0,Full Demolition,1
+MN1101,2026.0,Earth Work,3
+MN1101,2026.0,Foundation,10
+MN1102,2021.0,Earth Work,1
+MN1102,2021.0,Foundation,1
+MN1102,2022.0,Earth Work,4
+MN1102,2022.0,Foundation,7
+MN1102,2023.0,Earth Work,3
+MN1102,2023.0,Foundation,3
+MN1102,2023.0,Full Demolition,1
+MN1102,2024.0,Earth Work,1
+MN1102,2024.0,Foundation,9
+MN1102,2024.0,Full Demolition,1
+MN1102,2025.0,Earth Work,1
+MN1102,2025.0,Foundation,3
+MN1102,2026.0,Earth Work,2
+MN1102,2026.0,Foundation,33
+MN1102,2026.0,Full Demolition,1
+MN1191,2023.0,Foundation,1
+MN1191,2024.0,Foundation,1
+MN1191,2025.0,Earth Work,1
+MN1191,2025.0,Foundation,1
+MN1201,2021.0,Earth Work,1
+MN1201,2021.0,Foundation,4
+MN1201,2022.0,Earth Work,1
+MN1201,2022.0,Foundation,4
+MN1201,2023.0,Earth Work,1
+MN1201,2023.0,Foundation,4
+MN1201,2024.0,Foundation,3
+MN1201,2024.0,Full Demolition,3
+MN1201,2025.0,Earth Work,2
+MN1201,2025.0,Full Demolition,3
+MN1201,2026.0,Earth Work,1
+MN1201,2026.0,Foundation,3
+MN1201,2026.0,Full Demolition,1
+MN1202,2021.0,Foundation,1
+MN1202,2022.0,Foundation,4
+MN1202,2023.0,Earth Work,2
+MN1202,2025.0,Earth Work,2
+MN1202,2025.0,Foundation,4
+MN1202,2026.0,Foundation,2
+MN1203,2021.0,Earth Work,1
+MN1203,2021.0,Foundation,2
+MN1203,2022.0,Earth Work,2
+MN1203,2022.0,Foundation,4
+MN1203,2023.0,Earth Work,1
+MN1203,2023.0,Foundation,2
+MN1203,2024.0,Earth Work,1
+MN1203,2024.0,Foundation,6
+MN1203,2025.0,Full Demolition,1
+MN1203,2026.0,Earth Work,1
+MN1203,2026.0,Foundation,5
+MN1203,2026.0,Full Demolition,3
+MN1292,2021.0,Foundation,1
+MN1292,2022.0,Earth Work,1
+MN1292,2023.0,Earth Work,1
+MN1292,2026.0,Foundation,2
+MN6491,2022.0,Foundation,4
+MN6491,2023.0,Earth Work,2
+MN6491,2023.0,Foundation,3
+MN6491,2024.0,Foundation,2
+MN6491,2025.0,Foundation,1
+MN6491,2026.0,Earth Work,2
+MN6491,2026.0,Foundation,2
+QN0101,2021.0,Earth Work,1
+QN0101,2021.0,Foundation,3
+QN0101,2022.0,Earth Work,4
+QN0101,2022.0,Foundation,12
+QN0101,2023.0,Earth Work,8
+QN0101,2023.0,Foundation,15
+QN0101,2023.0,Full Demolition,8
+QN0101,2024.0,Earth Work,4
+QN0101,2024.0,Foundation,9
+QN0101,2024.0,Full Demolition,9
+QN0101,2025.0,Earth Work,5
+QN0101,2025.0,Foundation,20
+QN0101,2025.0,Full Demolition,7
+QN0101,2026.0,Earth Work,3
+QN0101,2026.0,Foundation,11
+QN0101,2026.0,Full Demolition,5
+QN0102,2021.0,Earth Work,4
+QN0102,2021.0,Foundation,2
+QN0102,2022.0,Earth Work,7
+QN0102,2022.0,Foundation,16
+QN0102,2023.0,Earth Work,1
+QN0102,2023.0,Foundation,5
+QN0102,2024.0,Earth Work,2
+QN0102,2024.0,Foundation,9
+QN0102,2024.0,Full Demolition,4
+QN0102,2025.0,Foundation,4
+QN0102,2025.0,Full Demolition,5
+QN0102,2026.0,Earth Work,3
+QN0102,2026.0,Foundation,6
+QN0102,2026.0,Full Demolition,11
+QN0103,2021.0,Foundation,3
+QN0103,2022.0,Earth Work,2
+QN0103,2022.0,Foundation,13
+QN0103,2023.0,Foundation,8
+QN0103,2023.0,Full Demolition,2
+QN0103,2024.0,Earth Work,1
+QN0103,2024.0,Foundation,13
+QN0103,2024.0,Full Demolition,10
+QN0103,2025.0,Foundation,8
+QN0103,2025.0,Full Demolition,12
+QN0103,2026.0,Earth Work,1
+QN0103,2026.0,Foundation,10
+QN0103,2026.0,Full Demolition,14
+QN0104,2021.0,Earth Work,1
+QN0104,2021.0,Foundation,2
+QN0104,2022.0,Foundation,6
+QN0104,2023.0,Earth Work,1
+QN0104,2023.0,Foundation,4
+QN0104,2024.0,Earth Work,2
+QN0104,2024.0,Foundation,4
+QN0104,2024.0,Full Demolition,2
+QN0104,2025.0,Earth Work,1
+QN0104,2025.0,Foundation,3
+QN0104,2025.0,Full Demolition,7
+QN0104,2026.0,Earth Work,6
+QN0104,2026.0,Foundation,10
+QN0104,2026.0,Full Demolition,14
+QN0105,2021.0,Foundation,1
+QN0105,2022.0,Earth Work,4
+QN0105,2022.0,Foundation,13
+QN0105,2023.0,Earth Work,2
+QN0105,2023.0,Foundation,7
+QN0105,2023.0,Full Demolition,3
+QN0105,2024.0,Foundation,9
+QN0105,2024.0,Full Demolition,3
+QN0105,2025.0,Earth Work,1
+QN0105,2025.0,Foundation,9
+QN0105,2025.0,Full Demolition,16
+QN0105,2026.0,Earth Work,3
+QN0105,2026.0,Foundation,9
+QN0105,2026.0,Full Demolition,12
+QN0151,2024.0,Earth Work,1
+QN0151,2025.0,Foundation,1
+QN0161,2021.0,Foundation,1
+QN0161,2022.0,Foundation,3
+QN0161,2026.0,Full Demolition,1
+QN0171,2022.0,Foundation,1
+QN0171,2025.0,Earth Work,1
+QN0171,2025.0,Foundation,2
+QN0171,2026.0,Foundation,1
+QN0201,2021.0,Foundation,5
+QN0201,2022.0,Earth Work,7
+QN0201,2022.0,Foundation,9
+QN0201,2023.0,Earth Work,3
+QN0201,2023.0,Foundation,7
+QN0201,2024.0,Earth Work,5
+QN0201,2024.0,Foundation,7
+QN0201,2024.0,Full Demolition,11
+QN0201,2025.0,Earth Work,2
+QN0201,2025.0,Foundation,13
+QN0201,2025.0,Full Demolition,3
+QN0201,2026.0,Earth Work,3
+QN0201,2026.0,Foundation,9
+QN0201,2026.0,Full Demolition,16
+QN0202,2021.0,Earth Work,2
+QN0202,2021.0,Foundation,3
+QN0202,2022.0,Earth Work,7
+QN0202,2022.0,Foundation,11
+QN0202,2023.0,Earth Work,2
+QN0202,2023.0,Foundation,6
+QN0202,2023.0,Full Demolition,4
+QN0202,2024.0,Earth Work,5
+QN0202,2024.0,Foundation,5
+QN0202,2024.0,Full Demolition,2
+QN0202,2025.0,Earth Work,4
+QN0202,2025.0,Foundation,5
+QN0202,2025.0,Full Demolition,3
+QN0202,2026.0,Earth Work,2
+QN0202,2026.0,Foundation,6
+QN0202,2026.0,Full Demolition,4
+QN0203,2021.0,Earth Work,2
+QN0203,2021.0,Foundation,2
+QN0203,2022.0,Earth Work,3
+QN0203,2022.0,Foundation,6
+QN0203,2023.0,Earth Work,1
+QN0203,2023.0,Foundation,6
+QN0203,2023.0,Full Demolition,4
+QN0203,2024.0,Earth Work,5
+QN0203,2024.0,Foundation,7
+QN0203,2024.0,Full Demolition,5
+QN0203,2025.0,Earth Work,3
+QN0203,2025.0,Foundation,9
+QN0203,2025.0,Full Demolition,7
+QN0203,2026.0,Earth Work,6
+QN0203,2026.0,Foundation,9
+QN0203,2026.0,Full Demolition,7
+QN0261,2023.0,Full Demolition,1
+QN0261,2024.0,Foundation,1
+QN0301,2021.0,Earth Work,2
+QN0301,2021.0,Foundation,2
+QN0301,2022.0,Earth Work,2
+QN0301,2022.0,Foundation,3
+QN0301,2023.0,Earth Work,1
+QN0301,2023.0,Foundation,2
+QN0301,2023.0,Full Demolition,2
+QN0301,2024.0,Earth Work,2
+QN0301,2024.0,Foundation,6
+QN0301,2025.0,Foundation,6
+QN0301,2025.0,Full Demolition,2
+QN0301,2026.0,Earth Work,2
+QN0301,2026.0,Foundation,8
+QN0301,2026.0,Full Demolition,1
+QN0302,2021.0,Earth Work,3
+QN0302,2021.0,Foundation,7
+QN0302,2022.0,Earth Work,2
+QN0302,2022.0,Foundation,3
+QN0302,2023.0,Earth Work,3
+QN0302,2023.0,Foundation,7
+QN0302,2024.0,Earth Work,4
+QN0302,2024.0,Foundation,1
+QN0302,2024.0,Full Demolition,1
+QN0302,2025.0,Earth Work,2
+QN0302,2025.0,Foundation,5
+QN0302,2025.0,Full Demolition,3
+QN0302,2026.0,Earth Work,4
+QN0302,2026.0,Foundation,12
+QN0302,2026.0,Full Demolition,5
+QN0303,2021.0,Earth Work,1
+QN0303,2021.0,Foundation,1
+QN0303,2022.0,Earth Work,2
+QN0303,2022.0,Foundation,5
+QN0303,2023.0,Earth Work,1
+QN0303,2023.0,Foundation,3
+QN0303,2023.0,Full Demolition,2
+QN0303,2024.0,Earth Work,1
+QN0303,2024.0,Foundation,2
+QN0303,2024.0,Full Demolition,1
+QN0303,2025.0,Earth Work,3
+QN0303,2025.0,Foundation,2
+QN0303,2025.0,Full Demolition,6
+QN0303,2026.0,Earth Work,2
+QN0303,2026.0,Foundation,3
+QN0303,2026.0,Full Demolition,2
+QN0401,2021.0,Foundation,1
+QN0401,2022.0,Earth Work,7
+QN0401,2022.0,Foundation,16
+QN0401,2023.0,Foundation,9
+QN0401,2023.0,Full Demolition,2
+QN0401,2024.0,Earth Work,7
+QN0401,2024.0,Foundation,16
+QN0401,2024.0,Full Demolition,4
+QN0401,2025.0,Earth Work,2
+QN0401,2025.0,Foundation,7
+QN0401,2025.0,Full Demolition,10
+QN0401,2026.0,Earth Work,4
+QN0401,2026.0,Foundation,12
+QN0401,2026.0,Full Demolition,9
+QN0402,2021.0,Foundation,1
+QN0402,2022.0,Earth Work,5
+QN0402,2022.0,Foundation,3
+QN0402,2023.0,Earth Work,6
+QN0402,2023.0,Foundation,10
+QN0402,2023.0,Full Demolition,1
+QN0402,2024.0,Earth Work,2
+QN0402,2024.0,Foundation,4
+QN0402,2025.0,Earth Work,4
+QN0402,2025.0,Foundation,4
+QN0402,2025.0,Full Demolition,5
+QN0402,2026.0,Earth Work,1
+QN0402,2026.0,Foundation,8
+QN0402,2026.0,Full Demolition,12
+QN0501,2021.0,Earth Work,3
+QN0501,2021.0,Foundation,3
+QN0501,2022.0,Earth Work,3
+QN0501,2022.0,Foundation,6
+QN0501,2023.0,Earth Work,12
+QN0501,2023.0,Foundation,8
+QN0501,2023.0,Full Demolition,9
+QN0501,2024.0,Earth Work,6
+QN0501,2024.0,Foundation,6
+QN0501,2024.0,Full Demolition,3
+QN0501,2025.0,Earth Work,4
+QN0501,2025.0,Foundation,11
+QN0501,2025.0,Full Demolition,4
+QN0501,2026.0,Earth Work,8
+QN0501,2026.0,Foundation,8
+QN0501,2026.0,Full Demolition,11
+QN0502,2021.0,Foundation,1
+QN0502,2022.0,Foundation,6
+QN0502,2023.0,Earth Work,10
+QN0502,2023.0,Foundation,5
+QN0502,2023.0,Full Demolition,3
+QN0502,2024.0,Earth Work,1
+QN0502,2024.0,Foundation,5
+QN0502,2025.0,Foundation,8
+QN0502,2025.0,Full Demolition,3
+QN0502,2026.0,Earth Work,1
+QN0502,2026.0,Foundation,10
+QN0502,2026.0,Full Demolition,4
+QN0503,2021.0,Foundation,4
+QN0503,2022.0,Earth Work,1
+QN0503,2022.0,Foundation,3
+QN0503,2023.0,Earth Work,1
+QN0503,2023.0,Foundation,1
+QN0503,2024.0,Foundation,5
+QN0503,2025.0,Foundation,2
+QN0503,2025.0,Full Demolition,2
+QN0503,2026.0,Foundation,5
+QN0504,2021.0,Earth Work,2
+QN0504,2021.0,Foundation,2
+QN0504,2022.0,Earth Work,1
+QN0504,2022.0,Foundation,5
+QN0504,2023.0,Earth Work,6
+QN0504,2023.0,Foundation,7
+QN0504,2024.0,Earth Work,4
+QN0504,2024.0,Foundation,9
+QN0504,2024.0,Full Demolition,4
+QN0504,2025.0,Earth Work,4
+QN0504,2025.0,Foundation,5
+QN0504,2025.0,Full Demolition,2
+QN0504,2026.0,Earth Work,2
+QN0504,2026.0,Foundation,6
+QN0504,2026.0,Full Demolition,1
+QN0573,2025.0,Foundation,1
+QN0601,2021.0,Foundation,1
+QN0601,2022.0,Earth Work,4
+QN0601,2022.0,Foundation,6
+QN0601,2023.0,Earth Work,1
+QN0601,2023.0,Foundation,2
+QN0601,2024.0,Foundation,2
+QN0601,2024.0,Full Demolition,2
+QN0601,2025.0,Foundation,2
+QN0601,2026.0,Earth Work,6
+QN0601,2026.0,Foundation,5
+QN0601,2026.0,Full Demolition,3
+QN0602,2021.0,Foundation,5
+QN0602,2022.0,Earth Work,4
+QN0602,2022.0,Foundation,16
+QN0602,2023.0,Earth Work,6
+QN0602,2023.0,Foundation,11
+QN0602,2024.0,Earth Work,2
+QN0602,2024.0,Foundation,7
+QN0602,2024.0,Full Demolition,2
+QN0602,2025.0,Earth Work,6
+QN0602,2025.0,Foundation,22
+QN0602,2025.0,Full Demolition,6
+QN0602,2026.0,Earth Work,5
+QN0602,2026.0,Foundation,12
+QN0602,2026.0,Full Demolition,4
+QN0701,2021.0,Earth Work,1
+QN0701,2021.0,Foundation,7
+QN0701,2022.0,Earth Work,13
+QN0701,2022.0,Foundation,7
+QN0701,2023.0,Earth Work,8
+QN0701,2023.0,Foundation,6
+QN0701,2023.0,Full Demolition,6
+QN0701,2024.0,Earth Work,7
+QN0701,2024.0,Foundation,13
+QN0701,2024.0,Full Demolition,9
+QN0701,2025.0,Earth Work,8
+QN0701,2025.0,Foundation,12
+QN0701,2025.0,Full Demolition,5
+QN0701,2026.0,Earth Work,9
+QN0701,2026.0,Foundation,11
+QN0701,2026.0,Full Demolition,14
+QN0702,2021.0,Earth Work,4
+QN0702,2021.0,Foundation,10
+QN0702,2022.0,Earth Work,15
+QN0702,2022.0,Foundation,24
+QN0702,2023.0,Earth Work,20
+QN0702,2023.0,Foundation,13
+QN0702,2023.0,Full Demolition,4
+QN0702,2024.0,Earth Work,18
+QN0702,2024.0,Foundation,22
+QN0702,2024.0,Full Demolition,14
+QN0702,2025.0,Earth Work,9
+QN0702,2025.0,Foundation,16
+QN0702,2025.0,Full Demolition,12
+QN0702,2026.0,Earth Work,18
+QN0702,2026.0,Foundation,22
+QN0702,2026.0,Full Demolition,18
+QN0703,2021.0,Earth Work,3
+QN0703,2021.0,Foundation,3
+QN0703,2022.0,Earth Work,4
+QN0703,2022.0,Foundation,8
+QN0703,2023.0,Earth Work,3
+QN0703,2023.0,Foundation,5
+QN0703,2023.0,Full Demolition,1
+QN0703,2024.0,Earth Work,1
+QN0703,2024.0,Foundation,4
+QN0703,2025.0,Earth Work,5
+QN0703,2025.0,Foundation,4
+QN0703,2025.0,Full Demolition,1
+QN0703,2026.0,Earth Work,4
+QN0703,2026.0,Foundation,13
+QN0703,2026.0,Full Demolition,3
+QN0704,2021.0,Earth Work,6
+QN0704,2021.0,Foundation,2
+QN0704,2022.0,Earth Work,6
+QN0704,2022.0,Foundation,18
+QN0704,2023.0,Earth Work,7
+QN0704,2023.0,Foundation,17
+QN0704,2023.0,Full Demolition,3
+QN0704,2024.0,Earth Work,13
+QN0704,2024.0,Foundation,16
+QN0704,2024.0,Full Demolition,11
+QN0704,2025.0,Earth Work,6
+QN0704,2025.0,Foundation,17
+QN0704,2025.0,Full Demolition,13
+QN0704,2026.0,Earth Work,10
+QN0704,2026.0,Foundation,15
+QN0704,2026.0,Full Demolition,16
+QN0705,2021.0,Earth Work,4
+QN0705,2021.0,Foundation,1
+QN0705,2022.0,Earth Work,14
+QN0705,2022.0,Foundation,18
+QN0705,2023.0,Earth Work,9
+QN0705,2023.0,Foundation,16
+QN0705,2023.0,Full Demolition,8
+QN0705,2024.0,Earth Work,13
+QN0705,2024.0,Foundation,13
+QN0705,2024.0,Full Demolition,4
+QN0705,2025.0,Earth Work,16
+QN0705,2025.0,Foundation,20
+QN0705,2025.0,Full Demolition,20
+QN0705,2026.0,Earth Work,12
+QN0705,2026.0,Foundation,24
+QN0705,2026.0,Full Demolition,22
+QN0706,2021.0,Earth Work,3
+QN0706,2021.0,Foundation,3
+QN0706,2022.0,Earth Work,20
+QN0706,2022.0,Foundation,17
+QN0706,2023.0,Earth Work,13
+QN0706,2023.0,Foundation,4
+QN0706,2023.0,Full Demolition,2
+QN0706,2024.0,Earth Work,7
+QN0706,2024.0,Foundation,12
+QN0706,2024.0,Full Demolition,6
+QN0706,2025.0,Earth Work,7
+QN0706,2025.0,Foundation,4
+QN0706,2025.0,Full Demolition,1
+QN0706,2026.0,Earth Work,7
+QN0706,2026.0,Foundation,10
+QN0706,2026.0,Full Demolition,7
+QN0707,2021.0,Earth Work,1
+QN0707,2021.0,Foundation,2
+QN0707,2022.0,Earth Work,7
+QN0707,2022.0,Foundation,8
+QN0707,2023.0,Earth Work,6
+QN0707,2023.0,Foundation,24
+QN0707,2023.0,Full Demolition,2
+QN0707,2024.0,Earth Work,7
+QN0707,2024.0,Foundation,15
+QN0707,2024.0,Full Demolition,17
+QN0707,2025.0,Earth Work,2
+QN0707,2025.0,Foundation,10
+QN0707,2025.0,Full Demolition,4
+QN0707,2026.0,Earth Work,4
+QN0707,2026.0,Foundation,12
+QN0707,2026.0,Full Demolition,12
+QN0761,2025.0,Full Demolition,1
+QN0791,2026.0,Foundation,1
+QN0801,2021.0,Foundation,5
+QN0801,2022.0,Earth Work,3
+QN0801,2022.0,Foundation,14
+QN0801,2023.0,Earth Work,5
+QN0801,2023.0,Foundation,10
+QN0801,2024.0,Earth Work,9
+QN0801,2024.0,Foundation,10
+QN0801,2024.0,Full Demolition,4
+QN0801,2025.0,Earth Work,7
+QN0801,2025.0,Foundation,10
+QN0801,2026.0,Earth Work,8
+QN0801,2026.0,Foundation,16
+QN0801,2026.0,Full Demolition,3
+QN0802,2021.0,Earth Work,5
+QN0802,2021.0,Foundation,8
+QN0802,2022.0,Earth Work,4
+QN0802,2022.0,Foundation,8
+QN0802,2023.0,Earth Work,5
+QN0802,2023.0,Foundation,14
+QN0802,2023.0,Full Demolition,3
+QN0802,2024.0,Earth Work,4
+QN0802,2024.0,Foundation,7
+QN0802,2025.0,Earth Work,11
+QN0802,2025.0,Foundation,7
+QN0802,2025.0,Full Demolition,6
+QN0802,2026.0,Earth Work,9
+QN0802,2026.0,Foundation,7
+QN0802,2026.0,Full Demolition,6
+QN0803,2021.0,Earth Work,2
+QN0803,2021.0,Foundation,5
+QN0803,2022.0,Earth Work,5
+QN0803,2022.0,Foundation,8
+QN0803,2023.0,Earth Work,8
+QN0803,2023.0,Foundation,14
+QN0803,2023.0,Full Demolition,2
+QN0803,2024.0,Earth Work,9
+QN0803,2024.0,Foundation,17
+QN0803,2024.0,Full Demolition,13
+QN0803,2025.0,Earth Work,11
+QN0803,2025.0,Foundation,11
+QN0803,2025.0,Full Demolition,5
+QN0803,2026.0,Earth Work,12
+QN0803,2026.0,Foundation,18
+QN0803,2026.0,Full Demolition,15
+QN0804,2021.0,Earth Work,1
+QN0804,2021.0,Foundation,7
+QN0804,2022.0,Earth Work,6
+QN0804,2022.0,Foundation,15
+QN0804,2023.0,Earth Work,5
+QN0804,2023.0,Foundation,17
+QN0804,2023.0,Full Demolition,8
+QN0804,2024.0,Earth Work,6
+QN0804,2024.0,Foundation,12
+QN0804,2024.0,Full Demolition,11
+QN0804,2025.0,Earth Work,13
+QN0804,2025.0,Foundation,19
+QN0804,2025.0,Full Demolition,5
+QN0804,2026.0,Earth Work,8
+QN0804,2026.0,Foundation,25
+QN0804,2026.0,Full Demolition,7
+QN0805,2021.0,Foundation,4
+QN0805,2022.0,Foundation,8
+QN0805,2023.0,Foundation,4
+QN0805,2024.0,Earth Work,2
+QN0805,2024.0,Foundation,6
+QN0805,2024.0,Full Demolition,2
+QN0805,2025.0,Earth Work,5
+QN0805,2025.0,Foundation,5
+QN0805,2025.0,Full Demolition,4
+QN0805,2026.0,Earth Work,3
+QN0805,2026.0,Foundation,5
+QN0805,2026.0,Full Demolition,8
+QN0901,2021.0,Earth Work,2
+QN0901,2021.0,Foundation,4
+QN0901,2022.0,Earth Work,2
+QN0901,2022.0,Foundation,6
+QN0901,2023.0,Earth Work,2
+QN0901,2023.0,Foundation,3
+QN0901,2023.0,Full Demolition,2
+QN0901,2024.0,Foundation,2
+QN0901,2024.0,Full Demolition,2
+QN0901,2025.0,Earth Work,2
+QN0901,2025.0,Foundation,7
+QN0901,2025.0,Full Demolition,3
+QN0901,2026.0,Foundation,7
+QN0901,2026.0,Full Demolition,2
+QN0902,2021.0,Earth Work,1
+QN0902,2021.0,Foundation,1
+QN0902,2022.0,Earth Work,1
+QN0902,2022.0,Foundation,1
+QN0902,2023.0,Earth Work,4
+QN0902,2023.0,Foundation,1
+QN0902,2023.0,Full Demolition,1
+QN0902,2024.0,Earth Work,1
+QN0902,2024.0,Foundation,1
+QN0902,2025.0,Earth Work,2
+QN0902,2025.0,Foundation,3
+QN0902,2025.0,Full Demolition,1
+QN0902,2026.0,Earth Work,2
+QN0902,2026.0,Foundation,3
+QN0902,2026.0,Full Demolition,5
+QN0903,2021.0,Foundation,3
+QN0903,2022.0,Foundation,5
+QN0903,2023.0,Earth Work,1
+QN0903,2023.0,Full Demolition,2
+QN0903,2024.0,Earth Work,1
+QN0903,2024.0,Foundation,3
+QN0903,2024.0,Full Demolition,1
+QN0903,2025.0,Earth Work,4
+QN0903,2025.0,Foundation,7
+QN0903,2025.0,Full Demolition,3
+QN0903,2026.0,Earth Work,5
+QN0903,2026.0,Foundation,4
+QN0903,2026.0,Full Demolition,1
+QN0904,2021.0,Foundation,1
+QN0904,2022.0,Earth Work,1
+QN0904,2022.0,Foundation,4
+QN0904,2023.0,Earth Work,2
+QN0904,2023.0,Foundation,2
+QN0904,2024.0,Earth Work,3
+QN0904,2024.0,Foundation,8
+QN0904,2024.0,Full Demolition,1
+QN0904,2025.0,Earth Work,1
+QN0904,2025.0,Foundation,4
+QN0904,2025.0,Full Demolition,1
+QN0904,2026.0,Earth Work,1
+QN0904,2026.0,Foundation,2
+QN0904,2026.0,Full Demolition,1
+QN0905,2021.0,Foundation,1
+QN0905,2022.0,Foundation,2
+QN0905,2023.0,Foundation,1
+QN0905,2024.0,Foundation,1
+QN0905,2025.0,Foundation,4
+QN0905,2025.0,Full Demolition,1
+QN0905,2026.0,Earth Work,1
+QN0905,2026.0,Foundation,1
+QN1001,2021.0,Earth Work,9
+QN1001,2021.0,Foundation,11
+QN1001,2022.0,Earth Work,18
+QN1001,2022.0,Foundation,13
+QN1001,2023.0,Earth Work,14
+QN1001,2023.0,Foundation,21
+QN1001,2023.0,Full Demolition,3
+QN1001,2024.0,Earth Work,14
+QN1001,2024.0,Foundation,14
+QN1001,2024.0,Full Demolition,7
+QN1001,2025.0,Earth Work,18
+QN1001,2025.0,Foundation,22
+QN1001,2025.0,Full Demolition,8
+QN1001,2026.0,Earth Work,9
+QN1001,2026.0,Foundation,27
+QN1001,2026.0,Full Demolition,8
+QN1002,2021.0,Earth Work,1
+QN1002,2021.0,Foundation,4
+QN1002,2022.0,Earth Work,5
+QN1002,2022.0,Foundation,2
+QN1002,2023.0,Earth Work,1
+QN1002,2023.0,Foundation,10
+QN1002,2024.0,Foundation,14
+QN1002,2024.0,Full Demolition,2
+QN1002,2025.0,Earth Work,1
+QN1002,2025.0,Foundation,10
+QN1002,2025.0,Full Demolition,2
+QN1002,2026.0,Earth Work,3
+QN1002,2026.0,Foundation,3
+QN1002,2026.0,Full Demolition,1
+QN1003,2021.0,Foundation,2
+QN1003,2022.0,Earth Work,1
+QN1003,2022.0,Foundation,6
+QN1003,2023.0,Earth Work,2
+QN1003,2023.0,Foundation,2
+QN1003,2024.0,Earth Work,1
+QN1003,2024.0,Foundation,1
+QN1003,2025.0,Foundation,4
+QN1003,2025.0,Full Demolition,2
+QN1003,2026.0,Earth Work,5
+QN1003,2026.0,Foundation,4
+QN1101,2021.0,Earth Work,8
+QN1101,2021.0,Foundation,7
+QN1101,2022.0,Earth Work,14
+QN1101,2022.0,Foundation,19
+QN1101,2023.0,Earth Work,6
+QN1101,2023.0,Foundation,22
+QN1101,2023.0,Full Demolition,4
+QN1101,2024.0,Earth Work,11
+QN1101,2024.0,Foundation,22
+QN1101,2024.0,Full Demolition,5
+QN1101,2025.0,Earth Work,12
+QN1101,2025.0,Foundation,13
+QN1101,2025.0,Full Demolition,12
+QN1101,2026.0,Earth Work,6
+QN1101,2026.0,Foundation,19
+QN1101,2026.0,Full Demolition,9
+QN1102,2021.0,Earth Work,7
+QN1102,2021.0,Foundation,6
+QN1102,2022.0,Earth Work,18
+QN1102,2022.0,Foundation,28
+QN1102,2023.0,Earth Work,13
+QN1102,2023.0,Foundation,18
+QN1102,2023.0,Full Demolition,7
+QN1102,2024.0,Earth Work,16
+QN1102,2024.0,Foundation,28
+QN1102,2024.0,Full Demolition,6
+QN1102,2025.0,Earth Work,16
+QN1102,2025.0,Foundation,28
+QN1102,2025.0,Full Demolition,15
+QN1102,2026.0,Earth Work,21
+QN1102,2026.0,Foundation,35
+QN1102,2026.0,Full Demolition,15
+QN1103,2021.0,Earth Work,6
+QN1103,2021.0,Foundation,7
+QN1103,2022.0,Earth Work,13
+QN1103,2022.0,Foundation,18
+QN1103,2023.0,Earth Work,5
+QN1103,2023.0,Foundation,10
+QN1103,2023.0,Full Demolition,1
+QN1103,2024.0,Earth Work,13
+QN1103,2024.0,Foundation,18
+QN1103,2024.0,Full Demolition,13
+QN1103,2025.0,Earth Work,5
+QN1103,2025.0,Foundation,11
+QN1103,2025.0,Full Demolition,1
+QN1103,2026.0,Earth Work,10
+QN1103,2026.0,Foundation,16
+QN1103,2026.0,Full Demolition,6
+QN1104,2021.0,Earth Work,4
+QN1104,2021.0,Foundation,6
+QN1104,2022.0,Earth Work,8
+QN1104,2022.0,Foundation,15
+QN1104,2023.0,Earth Work,6
+QN1104,2023.0,Foundation,6
+QN1104,2023.0,Full Demolition,1
+QN1104,2024.0,Earth Work,6
+QN1104,2024.0,Foundation,12
+QN1104,2024.0,Full Demolition,3
+QN1104,2025.0,Earth Work,15
+QN1104,2025.0,Foundation,18
+QN1104,2025.0,Full Demolition,5
+QN1104,2026.0,Earth Work,11
+QN1104,2026.0,Foundation,14
+QN1104,2026.0,Full Demolition,3
+QN1201,2021.0,Earth Work,1
+QN1201,2021.0,Foundation,1
+QN1201,2022.0,Earth Work,7
+QN1201,2022.0,Foundation,20
+QN1201,2023.0,Earth Work,9
+QN1201,2023.0,Foundation,9
+QN1201,2023.0,Full Demolition,6
+QN1201,2024.0,Earth Work,5
+QN1201,2024.0,Foundation,8
+QN1201,2024.0,Full Demolition,9
+QN1201,2025.0,Earth Work,12
+QN1201,2025.0,Foundation,17
+QN1201,2025.0,Full Demolition,22
+QN1201,2026.0,Earth Work,3
+QN1201,2026.0,Foundation,15
+QN1201,2026.0,Full Demolition,9
+QN1202,2021.0,Earth Work,1
+QN1202,2021.0,Foundation,2
+QN1202,2022.0,Earth Work,2
+QN1202,2022.0,Foundation,8
+QN1202,2023.0,Earth Work,6
+QN1202,2023.0,Foundation,18
+QN1202,2023.0,Full Demolition,1
+QN1202,2024.0,Earth Work,6
+QN1202,2024.0,Foundation,13
+QN1202,2024.0,Full Demolition,3
+QN1202,2025.0,Earth Work,10
+QN1202,2025.0,Foundation,8
+QN1202,2025.0,Full Demolition,5
+QN1202,2026.0,Earth Work,8
+QN1202,2026.0,Foundation,17
+QN1202,2026.0,Full Demolition,5
+QN1203,2021.0,Earth Work,7
+QN1203,2021.0,Foundation,6
+QN1203,2022.0,Earth Work,10
+QN1203,2022.0,Foundation,17
+QN1203,2023.0,Earth Work,10
+QN1203,2023.0,Foundation,11
+QN1203,2023.0,Full Demolition,1
+QN1203,2024.0,Earth Work,14
+QN1203,2024.0,Foundation,22
+QN1203,2024.0,Full Demolition,5
+QN1203,2025.0,Earth Work,11
+QN1203,2025.0,Foundation,25
+QN1203,2025.0,Full Demolition,5
+QN1203,2026.0,Earth Work,13
+QN1203,2026.0,Foundation,25
+QN1203,2026.0,Full Demolition,12
+QN1204,2021.0,Foundation,11
+QN1204,2022.0,Earth Work,7
+QN1204,2022.0,Foundation,15
+QN1204,2023.0,Earth Work,3
+QN1204,2023.0,Foundation,8
+QN1204,2023.0,Full Demolition,2
+QN1204,2024.0,Earth Work,6
+QN1204,2024.0,Foundation,14
+QN1204,2024.0,Full Demolition,4
+QN1204,2025.0,Earth Work,7
+QN1204,2025.0,Foundation,15
+QN1204,2025.0,Full Demolition,2
+QN1204,2026.0,Earth Work,6
+QN1204,2026.0,Foundation,11
+QN1204,2026.0,Full Demolition,1
+QN1205,2021.0,Earth Work,4
+QN1205,2021.0,Foundation,10
+QN1205,2022.0,Earth Work,8
+QN1205,2022.0,Foundation,11
+QN1205,2023.0,Earth Work,4
+QN1205,2023.0,Foundation,10
+QN1205,2023.0,Full Demolition,5
+QN1205,2024.0,Earth Work,6
+QN1205,2024.0,Foundation,16
+QN1205,2025.0,Earth Work,6
+QN1205,2025.0,Foundation,14
+QN1205,2025.0,Full Demolition,3
+QN1205,2026.0,Earth Work,4
+QN1205,2026.0,Foundation,6
+QN1205,2026.0,Full Demolition,2
+QN1206,2021.0,Earth Work,3
+QN1206,2021.0,Foundation,2
+QN1206,2022.0,Earth Work,3
+QN1206,2022.0,Foundation,8
+QN1206,2023.0,Earth Work,2
+QN1206,2023.0,Foundation,1
+QN1206,2024.0,Earth Work,1
+QN1206,2024.0,Foundation,8
+QN1206,2024.0,Full Demolition,3
+QN1206,2025.0,Earth Work,1
+QN1206,2025.0,Foundation,9
+QN1206,2025.0,Full Demolition,4
+QN1206,2026.0,Earth Work,2
+QN1206,2026.0,Foundation,5
+QN1206,2026.0,Full Demolition,1
+QN1301,2021.0,Earth Work,1
+QN1301,2021.0,Foundation,6
+QN1301,2022.0,Earth Work,10
+QN1301,2022.0,Foundation,16
+QN1301,2023.0,Earth Work,11
+QN1301,2023.0,Foundation,10
+QN1301,2024.0,Earth Work,7
+QN1301,2024.0,Foundation,19
+QN1301,2024.0,Full Demolition,4
+QN1301,2025.0,Earth Work,4
+QN1301,2025.0,Foundation,17
+QN1301,2025.0,Full Demolition,4
+QN1301,2026.0,Earth Work,11
+QN1301,2026.0,Foundation,15
+QN1301,2026.0,Full Demolition,5
+QN1302,2021.0,Earth Work,1
+QN1302,2021.0,Foundation,2
+QN1302,2022.0,Earth Work,7
+QN1302,2022.0,Foundation,11
+QN1302,2023.0,Earth Work,3
+QN1302,2023.0,Foundation,5
+QN1302,2023.0,Full Demolition,4
+QN1302,2024.0,Earth Work,6
+QN1302,2024.0,Foundation,13
+QN1302,2024.0,Full Demolition,6
+QN1302,2025.0,Earth Work,5
+QN1302,2025.0,Foundation,5
+QN1302,2025.0,Full Demolition,2
+QN1302,2026.0,Earth Work,5
+QN1302,2026.0,Foundation,6
+QN1302,2026.0,Full Demolition,7
+QN1303,2021.0,Earth Work,1
+QN1303,2021.0,Foundation,4
+QN1303,2022.0,Earth Work,3
+QN1303,2022.0,Foundation,2
+QN1303,2023.0,Earth Work,2
+QN1303,2023.0,Foundation,12
+QN1303,2023.0,Full Demolition,3
+QN1303,2024.0,Earth Work,3
+QN1303,2024.0,Foundation,15
+QN1303,2025.0,Earth Work,6
+QN1303,2025.0,Foundation,6
+QN1303,2025.0,Full Demolition,4
+QN1303,2026.0,Earth Work,1
+QN1303,2026.0,Foundation,12
+QN1303,2026.0,Full Demolition,3
+QN1304,2022.0,Foundation,3
+QN1304,2023.0,Earth Work,2
+QN1304,2023.0,Foundation,2
+QN1304,2023.0,Full Demolition,1
+QN1304,2024.0,Earth Work,1
+QN1304,2024.0,Foundation,3
+QN1304,2025.0,Foundation,4
+QN1304,2026.0,Foundation,2
+QN1305,2021.0,Earth Work,3
+QN1305,2021.0,Foundation,2
+QN1305,2022.0,Earth Work,2
+QN1305,2022.0,Foundation,3
+QN1305,2023.0,Earth Work,2
+QN1305,2023.0,Foundation,1
+QN1305,2024.0,Earth Work,3
+QN1305,2024.0,Foundation,8
+QN1305,2024.0,Full Demolition,6
+QN1305,2025.0,Earth Work,8
+QN1305,2025.0,Foundation,12
+QN1305,2025.0,Full Demolition,2
+QN1305,2026.0,Earth Work,5
+QN1305,2026.0,Foundation,20
+QN1305,2026.0,Full Demolition,7
+QN1306,2021.0,Earth Work,1
+QN1306,2021.0,Foundation,4
+QN1306,2022.0,Earth Work,4
+QN1306,2022.0,Foundation,10
+QN1306,2023.0,Earth Work,12
+QN1306,2023.0,Foundation,11
+QN1306,2023.0,Full Demolition,2
+QN1306,2024.0,Earth Work,3
+QN1306,2024.0,Foundation,16
+QN1306,2024.0,Full Demolition,7
+QN1306,2025.0,Earth Work,9
+QN1306,2025.0,Foundation,19
+QN1306,2025.0,Full Demolition,6
+QN1306,2026.0,Earth Work,9
+QN1306,2026.0,Foundation,16
+QN1306,2026.0,Full Demolition,3
+QN1307,2021.0,Earth Work,2
+QN1307,2021.0,Foundation,5
+QN1307,2022.0,Earth Work,7
+QN1307,2022.0,Foundation,5
+QN1307,2023.0,Earth Work,4
+QN1307,2023.0,Foundation,6
+QN1307,2024.0,Earth Work,11
+QN1307,2024.0,Foundation,8
+QN1307,2024.0,Full Demolition,1
+QN1307,2025.0,Earth Work,8
+QN1307,2025.0,Foundation,11
+QN1307,2025.0,Full Demolition,3
+QN1307,2026.0,Earth Work,7
+QN1307,2026.0,Foundation,7
+QN1307,2026.0,Full Demolition,3
+QN1401,2021.0,Foundation,2
+QN1401,2022.0,Earth Work,7
+QN1401,2022.0,Foundation,16
+QN1401,2023.0,Earth Work,15
+QN1401,2023.0,Foundation,20
+QN1401,2023.0,Full Demolition,1
+QN1401,2024.0,Earth Work,17
+QN1401,2024.0,Foundation,16
+QN1401,2024.0,Full Demolition,5
+QN1401,2025.0,Earth Work,10
+QN1401,2025.0,Foundation,11
+QN1401,2025.0,Full Demolition,7
+QN1401,2026.0,Earth Work,17
+QN1401,2026.0,Foundation,12
+QN1401,2026.0,Full Demolition,13
+QN1402,2021.0,Earth Work,2
+QN1402,2021.0,Foundation,6
+QN1402,2022.0,Earth Work,13
+QN1402,2022.0,Foundation,11
+QN1402,2023.0,Earth Work,6
+QN1402,2023.0,Foundation,5
+QN1402,2023.0,Full Demolition,1
+QN1402,2024.0,Earth Work,4
+QN1402,2024.0,Foundation,10
+QN1402,2024.0,Full Demolition,4
+QN1402,2025.0,Earth Work,8
+QN1402,2025.0,Foundation,5
+QN1402,2025.0,Full Demolition,8
+QN1402,2026.0,Earth Work,5
+QN1402,2026.0,Foundation,7
+QN1402,2026.0,Full Demolition,1
+QN1403,2021.0,Earth Work,6
+QN1403,2021.0,Foundation,5
+QN1403,2022.0,Earth Work,7
+QN1403,2022.0,Foundation,11
+QN1403,2023.0,Earth Work,5
+QN1403,2023.0,Foundation,15
+QN1403,2023.0,Full Demolition,6
+QN1403,2024.0,Earth Work,7
+QN1403,2024.0,Foundation,13
+QN1403,2024.0,Full Demolition,8
+QN1403,2025.0,Earth Work,7
+QN1403,2025.0,Foundation,10
+QN1403,2025.0,Full Demolition,11
+QN1403,2026.0,Earth Work,7
+QN1403,2026.0,Foundation,15
+QN1403,2026.0,Full Demolition,6
+QN8191,2022.0,Foundation,1
+QN8191,2024.0,Foundation,2
+QN8191,2024.0,Full Demolition,1
+QN8191,2025.0,Earth Work,1
+QN8191,2025.0,Foundation,5
+QN8191,2026.0,Earth Work,3
+QN8191,2026.0,Foundation,1
+QN8381,2023.0,Foundation,1
+QN8492,2024.0,Foundation,1
+SI0101,2021.0,Foundation,1
+SI0101,2022.0,Earth Work,5
+SI0101,2022.0,Foundation,8
+SI0101,2023.0,Earth Work,2
+SI0101,2023.0,Full Demolition,1
+SI0101,2024.0,Earth Work,3
+SI0101,2024.0,Foundation,8
+SI0101,2024.0,Full Demolition,7
+SI0101,2025.0,Earth Work,1
+SI0101,2025.0,Foundation,4
+SI0101,2025.0,Full Demolition,4
+SI0101,2026.0,Earth Work,2
+SI0101,2026.0,Foundation,7
+SI0101,2026.0,Full Demolition,3
+SI0102,2021.0,Foundation,1
+SI0102,2022.0,Earth Work,2
+SI0102,2022.0,Foundation,2
+SI0102,2023.0,Earth Work,1
+SI0102,2023.0,Foundation,7
+SI0102,2023.0,Full Demolition,4
+SI0102,2024.0,Earth Work,2
+SI0102,2024.0,Foundation,3
+SI0102,2024.0,Full Demolition,2
+SI0102,2025.0,Earth Work,2
+SI0102,2025.0,Foundation,3
+SI0102,2025.0,Full Demolition,3
+SI0102,2026.0,Earth Work,1
+SI0102,2026.0,Foundation,13
+SI0102,2026.0,Full Demolition,3
+SI0103,2021.0,Foundation,9
+SI0103,2022.0,Earth Work,7
+SI0103,2022.0,Foundation,9
+SI0103,2023.0,Earth Work,2
+SI0103,2023.0,Foundation,10
+SI0103,2023.0,Full Demolition,4
+SI0103,2024.0,Earth Work,8
+SI0103,2024.0,Foundation,10
+SI0103,2024.0,Full Demolition,5
+SI0103,2025.0,Earth Work,5
+SI0103,2025.0,Foundation,17
+SI0103,2025.0,Full Demolition,6
+SI0103,2026.0,Earth Work,1
+SI0103,2026.0,Foundation,6
+SI0103,2026.0,Full Demolition,5
+SI0104,2021.0,Earth Work,4
+SI0104,2021.0,Foundation,6
+SI0104,2022.0,Earth Work,6
+SI0104,2022.0,Foundation,15
+SI0104,2023.0,Earth Work,6
+SI0104,2023.0,Foundation,16
+SI0104,2023.0,Full Demolition,6
+SI0104,2024.0,Earth Work,10
+SI0104,2024.0,Foundation,24
+SI0104,2024.0,Full Demolition,5
+SI0104,2025.0,Earth Work,6
+SI0104,2025.0,Foundation,16
+SI0104,2025.0,Full Demolition,8
+SI0104,2026.0,Earth Work,7
+SI0104,2026.0,Foundation,17
+SI0104,2026.0,Full Demolition,3
+SI0105,2021.0,Earth Work,5
+SI0105,2021.0,Foundation,8
+SI0105,2022.0,Earth Work,10
+SI0105,2022.0,Foundation,24
+SI0105,2023.0,Earth Work,13
+SI0105,2023.0,Foundation,17
+SI0105,2023.0,Full Demolition,5
+SI0105,2024.0,Earth Work,15
+SI0105,2024.0,Foundation,27
+SI0105,2024.0,Full Demolition,15
+SI0105,2025.0,Earth Work,7
+SI0105,2025.0,Foundation,25
+SI0105,2025.0,Full Demolition,14
+SI0105,2026.0,Earth Work,6
+SI0105,2026.0,Foundation,21
+SI0105,2026.0,Full Demolition,15
+SI0106,2022.0,Earth Work,2
+SI0106,2022.0,Foundation,8
+SI0106,2023.0,Earth Work,7
+SI0106,2023.0,Foundation,8
+SI0106,2023.0,Full Demolition,3
+SI0106,2024.0,Foundation,5
+SI0106,2024.0,Full Demolition,2
+SI0106,2025.0,Earth Work,1
+SI0106,2025.0,Foundation,4
+SI0106,2025.0,Full Demolition,2
+SI0106,2026.0,Earth Work,4
+SI0106,2026.0,Foundation,10
+SI0106,2026.0,Full Demolition,2
+SI0107,2021.0,Earth Work,1
+SI0107,2021.0,Foundation,11
+SI0107,2022.0,Earth Work,3
+SI0107,2022.0,Foundation,8
+SI0107,2023.0,Earth Work,3
+SI0107,2023.0,Foundation,6
+SI0107,2023.0,Full Demolition,12
+SI0107,2024.0,Earth Work,9
+SI0107,2024.0,Foundation,10
+SI0107,2024.0,Full Demolition,4
+SI0107,2025.0,Earth Work,4
+SI0107,2025.0,Foundation,10
+SI0107,2025.0,Full Demolition,1
+SI0107,2026.0,Earth Work,5
+SI0107,2026.0,Foundation,7
+SI0107,2026.0,Full Demolition,8
+SI0191,2026.0,Earth Work,1
+SI0191,2026.0,Foundation,1
+SI0201,2021.0,Earth Work,9
+SI0201,2021.0,Foundation,13
+SI0201,2022.0,Earth Work,11
+SI0201,2022.0,Foundation,25
+SI0201,2023.0,Earth Work,13
+SI0201,2023.0,Foundation,27
+SI0201,2023.0,Full Demolition,6
+SI0201,2024.0,Earth Work,8
+SI0201,2024.0,Foundation,50
+SI0201,2024.0,Full Demolition,9
+SI0201,2025.0,Earth Work,4
+SI0201,2025.0,Foundation,23
+SI0201,2025.0,Full Demolition,21
+SI0201,2026.0,Earth Work,6
+SI0201,2026.0,Foundation,32
+SI0201,2026.0,Full Demolition,14
+SI0202,2021.0,Earth Work,3
+SI0202,2021.0,Foundation,6
+SI0202,2022.0,Earth Work,7
+SI0202,2022.0,Foundation,18
+SI0202,2023.0,Earth Work,13
+SI0202,2023.0,Foundation,15
+SI0202,2023.0,Full Demolition,4
+SI0202,2024.0,Earth Work,10
+SI0202,2024.0,Foundation,25
+SI0202,2024.0,Full Demolition,12
+SI0202,2025.0,Earth Work,8
+SI0202,2025.0,Foundation,34
+SI0202,2025.0,Full Demolition,20
+SI0202,2026.0,Earth Work,22
+SI0202,2026.0,Foundation,34
+SI0202,2026.0,Full Demolition,18
+SI0203,2021.0,Earth Work,8
+SI0203,2021.0,Foundation,10
+SI0203,2022.0,Earth Work,5
+SI0203,2022.0,Foundation,27
+SI0203,2023.0,Earth Work,8
+SI0203,2023.0,Foundation,34
+SI0203,2023.0,Full Demolition,5
+SI0203,2024.0,Earth Work,3
+SI0203,2024.0,Foundation,21
+SI0203,2024.0,Full Demolition,10
+SI0203,2025.0,Earth Work,15
+SI0203,2025.0,Foundation,32
+SI0203,2025.0,Full Demolition,9
+SI0203,2026.0,Earth Work,16
+SI0203,2026.0,Foundation,47
+SI0203,2026.0,Full Demolition,10
+SI0204,2021.0,Earth Work,2
+SI0204,2021.0,Foundation,6
+SI0204,2022.0,Earth Work,9
+SI0204,2022.0,Foundation,13
+SI0204,2023.0,Earth Work,8
+SI0204,2023.0,Foundation,12
+SI0204,2023.0,Full Demolition,5
+SI0204,2024.0,Earth Work,8
+SI0204,2024.0,Foundation,26
+SI0204,2024.0,Full Demolition,13
+SI0204,2025.0,Earth Work,3
+SI0204,2025.0,Foundation,10
+SI0204,2025.0,Full Demolition,5
+SI0204,2026.0,Earth Work,5
+SI0204,2026.0,Foundation,20
+SI0204,2026.0,Full Demolition,6
+SI0301,2021.0,Earth Work,5
+SI0301,2021.0,Foundation,3
+SI0301,2022.0,Earth Work,12
+SI0301,2022.0,Foundation,15
+SI0301,2023.0,Earth Work,3
+SI0301,2023.0,Foundation,11
+SI0301,2023.0,Full Demolition,2
+SI0301,2024.0,Earth Work,3
+SI0301,2024.0,Foundation,12
+SI0301,2024.0,Full Demolition,2
+SI0301,2025.0,Foundation,8
+SI0301,2025.0,Full Demolition,7
+SI0301,2026.0,Earth Work,5
+SI0301,2026.0,Foundation,29
+SI0301,2026.0,Full Demolition,11
+SI0302,2021.0,Earth Work,4
+SI0302,2021.0,Foundation,17
+SI0302,2022.0,Earth Work,25
+SI0302,2022.0,Foundation,41
+SI0302,2023.0,Earth Work,13
+SI0302,2023.0,Foundation,37
+SI0302,2023.0,Full Demolition,9
+SI0302,2024.0,Earth Work,17
+SI0302,2024.0,Foundation,44
+SI0302,2024.0,Full Demolition,13
+SI0302,2025.0,Earth Work,10
+SI0302,2025.0,Foundation,38
+SI0302,2025.0,Full Demolition,17
+SI0302,2026.0,Earth Work,12
+SI0302,2026.0,Foundation,46
+SI0302,2026.0,Full Demolition,15
+SI0303,2021.0,Earth Work,1
+SI0303,2021.0,Foundation,3
+SI0303,2022.0,Earth Work,16
+SI0303,2022.0,Foundation,13
+SI0303,2023.0,Earth Work,4
+SI0303,2023.0,Foundation,11
+SI0303,2023.0,Full Demolition,3
+SI0303,2024.0,Earth Work,6
+SI0303,2024.0,Foundation,21
+SI0303,2024.0,Full Demolition,2
+SI0303,2025.0,Earth Work,15
+SI0303,2025.0,Foundation,13
+SI0303,2025.0,Full Demolition,3
+SI0303,2026.0,Earth Work,7
+SI0303,2026.0,Foundation,8
+SI0303,2026.0,Full Demolition,5
+SI0304,2021.0,Earth Work,5
+SI0304,2021.0,Foundation,19
+SI0304,2022.0,Earth Work,13
+SI0304,2022.0,Foundation,32
+SI0304,2023.0,Earth Work,19
+SI0304,2023.0,Foundation,43
+SI0304,2023.0,Full Demolition,7
+SI0304,2024.0,Earth Work,27
+SI0304,2024.0,Foundation,65
+SI0304,2024.0,Full Demolition,12
+SI0304,2025.0,Earth Work,13
+SI0304,2025.0,Foundation,51
+SI0304,2025.0,Full Demolition,36
+SI0304,2026.0,Earth Work,17
+SI0304,2026.0,Foundation,104
+SI0304,2026.0,Full Demolition,29
+SI0305,2021.0,Earth Work,2
+SI0305,2021.0,Foundation,6
+SI0305,2022.0,Earth Work,16
+SI0305,2022.0,Foundation,24
+SI0305,2023.0,Earth Work,8
+SI0305,2023.0,Foundation,24
+SI0305,2023.0,Full Demolition,4
+SI0305,2024.0,Earth Work,6
+SI0305,2024.0,Foundation,30
+SI0305,2024.0,Full Demolition,11
+SI0305,2025.0,Earth Work,9
+SI0305,2025.0,Foundation,35
+SI0305,2025.0,Full Demolition,14
+SI0305,2026.0,Earth Work,8
+SI0305,2026.0,Foundation,28
+SI0305,2026.0,Full Demolition,20
+SI0391,2026.0,Earth Work,1
+SI0391,2026.0,Foundation,1

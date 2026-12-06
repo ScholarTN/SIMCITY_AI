@@ -1,0 +1,76 @@
+county,borough,year,population,vintage
+005,Bronx County,2010,1387298,pep_2010s
+005,Bronx County,2011,1397335,pep_2010s
+005,Bronx County,2012,1411496,pep_2010s
+005,Bronx County,2013,1421928,pep_2010s
+005,Bronx County,2014,1430942,pep_2010s
+005,Bronx County,2015,1440005,pep_2010s
+005,Bronx County,2016,1444417,pep_2010s
+005,Bronx County,2017,1440625,pep_2010s
+005,Bronx County,2018,1432087,pep_2010s
+005,Bronx County,2019,1418207,pep_2010s
+047,Kings County,2010,2509828,pep_2010s
+047,Kings County,2011,2540817,pep_2010s
+047,Kings County,2012,2568450,pep_2010s
+047,Kings County,2013,2587684,pep_2010s
+047,Kings County,2014,2601513,pep_2010s
+047,Kings County,2015,2608794,pep_2010s
+047,Kings County,2016,2608423,pep_2010s
+047,Kings County,2017,2594676,pep_2010s
+047,Kings County,2018,2578074,pep_2010s
+047,Kings County,2019,2559903,pep_2010s
+061,New York County,2010,1588767,pep_2010s
+061,New York County,2011,1608293,pep_2010s
+061,New York County,2012,1623911,pep_2010s
+061,New York County,2013,1627491,pep_2010s
+061,New York County,2014,1630678,pep_2010s
+061,New York County,2015,1636063,pep_2010s
+061,New York County,2016,1635443,pep_2010s
+061,New York County,2017,1630698,pep_2010s
+061,New York County,2018,1629055,pep_2010s
+061,New York County,2019,1628706,pep_2010s
+081,Queens County,2010,2234701,pep_2010s
+081,Queens County,2011,2255482,pep_2010s
+081,Queens County,2012,2272222,pep_2010s
+081,Queens County,2013,2287185,pep_2010s
+081,Queens County,2014,2298736,pep_2010s
+081,Queens County,2015,2305838,pep_2010s
+081,Queens County,2016,2306830,pep_2010s
+081,Queens County,2017,2295808,pep_2010s
+081,Queens County,2018,2274605,pep_2010s
+081,Queens County,2019,2253858,pep_2010s
+085,Richmond County,2010,469615,pep_2010s
+085,Richmond County,2011,471021,pep_2010s
+085,Richmond County,2012,470614,pep_2010s
+085,Richmond County,2013,471803,pep_2010s
+085,Richmond County,2014,471937,pep_2010s
+085,Richmond County,2015,472349,pep_2010s
+085,Richmond County,2016,474040,pep_2010s
+085,Richmond County,2017,475671,pep_2010s
+085,Richmond County,2018,476260,pep_2010s
+085,Richmond County,2019,476143,pep_2010s
+005,Bronx County,2020,1459323,pep_2020s
+005,Bronx County,2021,1420392,pep_2020s
+005,Bronx County,2022,1384189,pep_2020s
+005,Bronx County,2023,1375266,pep_2020s
+005,Bronx County,2024,1384724,pep_2020s
+047,Kings County,2020,2716455,pep_2020s
+047,Kings County,2021,2634268,pep_2020s
+047,Kings County,2022,2596607,pep_2020s
+047,Kings County,2023,2592937,pep_2020s
+047,Kings County,2024,2617631,pep_2020s
+061,New York County,2020,1679602,pep_2020s
+061,New York County,2021,1576787,pep_2020s
+061,New York County,2022,1597103,pep_2020s
+061,New York County,2023,1633229,pep_2020s
+061,New York County,2024,1660664,pep_2020s
+081,Queens County,2020,2389813,pep_2020s
+081,Queens County,2021,2328286,pep_2020s
+081,Queens County,2022,2285640,pep_2020s
+081,Queens County,2023,2294682,pep_2020s
+081,Queens County,2024,2316841,pep_2020s
+085,Richmond County,2020,495113,pep_2020s
+085,Richmond County,2021,494039,pep_2020s
+085,Richmond County,2022,492640,pep_2020s
+085,Richmond County,2023,494774,pep_2020s
+085,Richmond County,2024,498212,pep_2020s

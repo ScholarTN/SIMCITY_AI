@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+# Data: raw downloads are reproducible via the pipeline and some licences forbid redistribution
+data/raw/*
+!data/raw/.gitkeep
+data/*.db
+data/exports/
+# Secrets / env
+.env
+.env.*
+!.env.example
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.zip
