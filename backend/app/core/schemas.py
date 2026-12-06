@@ -37,7 +37,7 @@ class SimulationParams(Strict):
 
 
 class PolicyIn(Strict):
-    name: str = Field(..., min_length=1, max_length=120, pattern=r"^[\w\s\-–.,()/&'#:]+$")
+    name: str = Field(..., min_length=1, max_length=120, pattern=r"^[\w\s\-–.,()/&'#:+]+$")
     type: PolicyType
     geometry: dict[str, Any] | None = None
     zone_ids: list[str] | None = Field(None, max_length=262)
@@ -92,7 +92,7 @@ class JobStatus(BaseModel):
 
 
 class ScenarioIn(Strict):
-    name: str = Field(..., min_length=1, max_length=120, pattern=r"^[\w\s\-–.,()/&'#:]+$")
+    name: str = Field(..., min_length=1, max_length=120, pattern=r"^[\w\s\-–.,()/&'#:+]+$")
     description: str = Field("", max_length=1000)
     params: SimulationParams = Field(default_factory=SimulationParams)
     policy_ids: list[str] = Field(default_factory=list, max_length=settings.max_policies_per_run)

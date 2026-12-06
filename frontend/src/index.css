@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body { @apply bg-bg text-fg font-sans antialiased; font-feature-settings: "tnum" 1, "cv11" 1; }
+::selection { background: rgba(6, 182, 212, 0.35); }
+* { scrollbar-width: thin; scrollbar-color: #24324A transparent; }
+.mapboxgl-ctrl-group { background: #151F30 !important; border: 1px solid #24324A; }
+.mapboxgl-ctrl-group button .mapboxgl-ctrl-icon { filter: invert(0.85); }
+.mapboxgl-ctrl-attrib { background: rgba(11, 17, 32, 0.75) !important; color: #94A3B8; }
+.mapboxgl-ctrl-attrib a { color: #94A3B8 !important; }
+.mapboxgl-popup-content { background: #151F30 !important; color: #F8FAFC; border: 1px solid #24324A; padding: 8px 10px !important; font-size: 12px; }
+.mapboxgl-popup-tip { border-top-color: #151F30 !important; border-bottom-color: #151F30 !important; }
+.recharts-cartesian-axis-tick-value { fill: #94A3B8; font-size: 11px; }
+.recharts-default-legend { font-size: 12px; }
